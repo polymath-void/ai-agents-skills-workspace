@@ -28,4 +28,4 @@ def organize_skills(base_path):
                 print(f"Moved to: {dest}")
 
 if __name__ == "__main__":
-    organize_skills("~/skills-workspace")
+    organize_skills("~/Workspace/Tools/skills-workspace")

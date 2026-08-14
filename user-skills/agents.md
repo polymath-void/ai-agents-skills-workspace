@@ -17,7 +17,7 @@ All agent session states, tool transcripts, scratch scripts, subagent logs, and 
 - **Active User Data Target**: `~/.gemini/antigravity-cli`
 - **Subagent Transcripts**: `~/.gemini/antigravity-cli/brain/<conversation-id>/`
 - **Knowledge Rules**: `~/.gemini/antigravity-cli/knowledge/`
-- **Skills Directory**: `~/.gemini/antigravity-cli/skills/` and `~/skills-workspace/`
+- **Skills Directory**: `~/.gemini/antigravity-cli/skills/` and `~/Workspace/Tools/skills-workspace/`
 
 ---
 
@@ -25,4 +25,4 @@ All agent session states, tool transcripts, scratch scripts, subagent logs, and 
 
 > [!IMPORTANT]
 > **Conclusion**:
-> All AI agents, subagents, and CLI workflows within this Termux environment operate under a unified, automated cloud backup protocol powered by `agy-backup`. On every AGY CLI startup (`agy`), an asynchronous background process automatically triggers `agy-backup backup --target all`, computing SHA-256 manifest deltas and updating the latest Google Drive backup instances (`/AGY_Backups`) without causing launch delays. Furthermore, all skill and agent modifications are authoritatively tracked and pushed via Git to `~/skills-workspace`. This ensures total disaster recovery, zero data loss across device migrations, and 100% state persistence across all AI agents.
+> All AI agents, subagents, and CLI workflows within this Termux environment operate under a unified, automated cloud backup protocol powered by `agy-backup`. On every AGY CLI startup (`agy`), an asynchronous background process automatically triggers `agy-backup backup --target all`, computing SHA-256 manifest deltas and updating the latest Google Drive backup instances (`/AGY_Backups`) without causing launch delays. Furthermore, all skill and agent modifications are authoritatively tracked and pushed via Git to `~/Workspace/Tools/skills-workspace`. This ensures total disaster recovery, zero data loss across device migrations, and 100% state persistence across all AI agents.

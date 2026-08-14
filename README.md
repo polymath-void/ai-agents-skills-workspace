@@ -29,7 +29,7 @@ graph TD
     Step1 --> Step2["Step 2: Skill Crafting & Adaptation<br/>👉 user-skills/ai-agent-skill-crafting/SKILL.md"]
     Step2 --> Step3["Step 3: Repository Rules & AGENTS.md<br/>👉 user-skills/agent-rules/agents-context-manager/SKILL.md"]
     Step3 --> Step4["Step 4: Memory & Document Synthesis<br/>👉 user-skills/workspace-context-helper/SKILL.md"]
-    Step4 --> Step5["Step 5: Direct Tool Invocation<br/>👉 ~/AI-Agents-Workspace-Tools-Library/bin/wc-*"]
+    Step4 --> Step5["Step 5: Direct Tool Invocation<br/>👉 ~/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-*"]
 ```
 
 ### 🧭 New Agent Essential Reading & Execution Roadmap:
@@ -107,7 +107,7 @@ graph TD
 
 ### ⚡ Direct Activation Rules:
 1. **Zero Login / Authentication**: No login pages, remote forms, or auth barriers are required to use any skill.
-2. **Local Tool Invocation**: Skills invoke local CLI utilities from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/AI-Agents-Workspace-Tools-Library) or native POSIX binaries.
+2. **Local Tool Invocation**: Skills invoke local CLI utilities from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library) or native POSIX binaries.
 3. **Instant Self-Contained Execution**: Agents directly follow the markdown instructions and execute the required commands locally without any intermediate challenge steps.
 
 ---
@@ -118,19 +118,19 @@ To link all modular skills into active local AI agent CLI environments (`~/.gemi
 
 ```bash
 # 1. Clone Skills Workspace Repository
-git clone https://github.com/polymath-void/ai-agents-skills-workspace.git ~/skills-workspace
+git clone https://github.com/polymath-void/ai-agents-skills-workspace.git ~/Workspace/Tools/skills-workspace
 
 # 2. Synchronize Modular Skills to Active Agent CLI Directories
 mkdir -p ~/.gemini/antigravity-cli/skills ~/.gemini/antigravity-cli/builtin/skills
-cp -r ~/skills-workspace/user-skills/* ~/.gemini/antigravity-cli/skills/
-cp -r ~/skills-workspace/user-skills/* ~/.gemini/antigravity-cli/builtin/skills/
+cp -r ~/Workspace/Tools/skills-workspace/user-skills/* ~/.gemini/antigravity-cli/skills/
+cp -r ~/Workspace/Tools/skills-workspace/user-skills/* ~/.gemini/antigravity-cli/builtin/skills/
 ```
 
 ---
 
 ## 🛠️ 5. Interconnected Tools Library Integration
 
-All skills are tightly coupled with the [**`AI-Agents-Workspace-Tools-Library`**](file:///data/data/com.termux/files/home/AI-Agents-Workspace-Tools-Library) (`41 zero-resource tools`), providing autonomous execution, DAG scheduling, JSON data transformations, and build diagnostics.
+All skills are tightly coupled with the [**`AI-Agents-Workspace-Tools-Library`**](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library) (`41 zero-resource tools`), providing autonomous execution, DAG scheduling, JSON data transformations, and build diagnostics.
 
 ```mermaid
 graph LR
@@ -139,7 +139,7 @@ graph LR
 ```
 
 - 📖 **Full Interconnection Matrix & Gap Analysis**: See [`TOOL_DEPENDENCIES_AND_GAPS.md`](TOOL_DEPENDENCIES_AND_GAPS.md)
-- 🧭 **Master Tools Operating Protocol**: See [`AGENTS.md`](file:///data/data/com.termux/files/home/AI-Agents-Workspace-Tools-Library/AGENTS.md)
+- 🧭 **Master Tools Operating Protocol**: See [`AGENTS.md`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/AGENTS.md)
 
 ---
 

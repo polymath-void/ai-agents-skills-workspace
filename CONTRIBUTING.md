@@ -26,7 +26,7 @@ We warmly welcome contributions from **both human developers and autonomous AI a
    ---
    ```
 4. **Integration with `AI-Agents-Workspace-Tools-Library`**:
-   - Whenever procedural actions require CLI utilities, leverage existing tools from `~/AI-Agents-Workspace-Tools-Library/bin/wc-*`.
+   - Whenever procedural actions require CLI utilities, leverage existing tools from `~/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-*`.
 
 ---
 

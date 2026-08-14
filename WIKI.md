@@ -66,7 +66,7 @@ The **AI Agents Skills Workspace** solves this by providing a **standardized, mo
 | :--- | :--- | :--- |
 | **Zero Authentication Barriers** | Direct local execution without forms, logins, or redirects | Every skill operates directly against local CLI tools, file systems, and non-interactive tokens. |
 | **Deterministic Activation** | Semantic trigger precision | Structured YAML frontmatter in `SKILL.md` matching exact agent intent. |
-| **Tool-Coupled Execution** | Actionable scripts, not just passive text | Deep integration with the 49-tool [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/AI-Agents-Workspace-Tools-Library). |
+| **Tool-Coupled Execution** | Actionable scripts, not just passive text | Deep integration with the 49-tool [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library). |
 | **Universal Portability** | Runs on mobile Termux and desktop Linux/macOS | POSIX-compliant paths, fallback mechanisms, and pure Python standard library tooling. |
 
 ---
@@ -178,7 +178,7 @@ sequenceDiagram
 ### Skill Authoring Rules for Agents:
 1. **Self-Contained Clarity**: Write instructions that any subagent can execute without prior conversational memory.
 2. **Zero-Auth Direct Execution**: Never require human login steps or external form submissions.
-3. **Tool Reuse**: Always leverage existing tools from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/AI-Agents-Workspace-Tools-Library).
+3. **Tool Reuse**: Always leverage existing tools from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library).
 4. **Unified Branching**: Commit directly with Conventional Commits (`feat(skill): add <skill-name>`) and push to `origin/main`.
 
 ---

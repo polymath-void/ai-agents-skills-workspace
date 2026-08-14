@@ -48,7 +48,7 @@
 ---
 
 ## 🛠️ Interconnected Tools Library (Complete 49-Tool Suite)
-- **Tools Library**: [`polymath-void/AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/AI-Agents-Workspace-Tools-Library) (`49 pure-Python tools across 4 categories`).
+- **Tools Library**: [`polymath-void/AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library) (`49 pure-Python tools across 4 categories`).
 - **Interconnection Matrix & Gap Analysis**: [`TOOL_DEPENDENCIES_AND_GAPS.md`](TOOL_DEPENDENCIES_AND_GAPS.md).
 - **Active Operational Tool Suite**:
   1. `wc-cloud-backup` (Autonomous incremental snapshot creator & cloud backup manager)
