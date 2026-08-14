@@ -76,16 +76,20 @@ To publish or update a skill across system environments:
 
 ```bash
 # 1. Write skill specification in workspace repository
-# File: $HOME/skills-workspace/user-skills/<skill-name>/SKILL.md
+# File: $HOME/Workspace/ai-agents-skills-workspace/user-skills/<skill-name>/SKILL.md
 
-# 2. Sync to local active agent CLI skill directories
+# 2. Run the organization script to automatically sort skills into user-skills or system-skills
+cd $HOME/Workspace/ai-agents-skills-workspace
+python3 organize_skills.py
+
+# 3. Sync to local active agent CLI skill directories
 mkdir -p ~/.gemini/antigravity-cli/skills/<skill-name> ~/.gemini/antigravity-cli/builtin/skills/<skill-name>
-cp -r $HOME/skills-workspace/user-skills/<skill-name>/* ~/.gemini/antigravity-cli/skills/<skill-name>/
-cp -r $HOME/skills-workspace/user-skills/<skill-name>/* ~/.gemini/antigravity-cli/builtin/skills/<skill-name>/
+cp -r $HOME/Workspace/ai-agents-skills-workspace/user-skills/<skill-name>/* ~/.gemini/antigravity-cli/skills/<skill-name>/
+cp -r $HOME/Workspace/ai-agents-skills-workspace/user-skills/<skill-name>/* ~/.gemini/antigravity-cli/builtin/skills/<skill-name>/
 
-# 3. Commit and push to remote skills repository
-git add user-skills/<skill-name>/SKILL.md
-git commit -m "feat(skills): add <skill-name> core skill"
+# 4. Commit and push to remote skills repository
+git add .
+git commit -m "feat(skills): add/organize <skill-name> core skill"
 git push origin main
 ```
 
