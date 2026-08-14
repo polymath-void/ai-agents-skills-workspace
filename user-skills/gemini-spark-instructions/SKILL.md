@@ -40,9 +40,9 @@ Personalized operational context, system priorities, and communication standards
 ---
 
 ## 🛠️ Required & Associated Workspace Tools
-When executing workflows under these instructions, activate these tools from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library):
+When executing workflows under these instructions, activate these tools from [`AI-Agents-Workspace-Tools-Library`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library):
 
-- [`wc-skill-pack`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-skill-pack) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-skill-pack.md)): Validates and lints modular `SKILL.md` packages.
-- [`wc-agent-memory`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-agent-memory) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-agent-memory.md)): Stores persistent facts, preferences, and session memory.
-- [`wc-context-pack`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-context-pack) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-context-pack.md)): Compresses context windows for high-density prompt payloads.
-- [`wc-git-sync`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-git-sync) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-git-sync.md)): Synchronizes multi-repo changes cleanly.
+- [`wc-skill-pack`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-skill-pack) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-skill-pack.md)): Validates and lints modular `SKILL.md` packages.
+- [`wc-agent-memory`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-agent-memory) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-agent-memory.md)): Stores persistent facts, preferences, and session memory.
+- [`wc-context-pack`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-context-pack) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-context-pack.md)): Compresses context windows for high-density prompt payloads.
+- [`wc-git-sync`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-git-sync) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-git-sync.md)): Synchronizes multi-repo changes cleanly.

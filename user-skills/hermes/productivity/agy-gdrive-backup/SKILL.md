@@ -9,7 +9,7 @@ description: Comprehensive workflow and procedures for backing up, restoring, au
 This skill defines standard operating procedures and workflows for managing, backing up, authenticating, and restoring AGY CLI (`agy`) user data to and from Google Drive.
 
 ## Data Scope & Target Directories
-- **Source Directory**: `~/.gemini/antigravity-cli` (`/data/data/com.termux/files/home/.gemini/antigravity-cli`)
+- **Source Directory**: `~/.gemini/antigravity-cli` (`$HOME/.gemini/antigravity-cli`)
 - **Remote Cloud Path**: Google Drive `/AGY_Backups/`
 
 ### 1. Inclusions (Essential User Data)

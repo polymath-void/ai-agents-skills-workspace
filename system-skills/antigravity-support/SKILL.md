@@ -60,10 +60,10 @@ If you need more details or have advanced configuration/migration needs, please 
 ---
 
 ## 🛠️ Required & Associated Agent Workspace Tools
-When supporting Antigravity AGY operations, subagent task dispatching, and workspace diagnosis, activate these tools from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library):
+When supporting Antigravity AGY operations, subagent task dispatching, and workspace diagnosis, activate these tools from [`AI-Agents-Workspace-Tools-Library`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library):
 
-- [`wc-tool-registry`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-tool-registry) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-tool-registry.md)): Queries and discovers matching AGY workspace tools dynamically.
-- [`wc-agent-probe`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-agent-probe) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-agent-probe.md)): Diagnoses AGY terminal environments, shell interpreters, and memory headroom.
-- [`wc-context-pack`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-context-pack) ([`docs`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/docs/tools/wc-context-pack.md)): Compresses AGY logs and conversation history transcripts before prompt injection.
+- [`wc-tool-registry`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-tool-registry) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-tool-registry.md)): Queries and discovers matching AGY workspace tools dynamically.
+- [`wc-agent-probe`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-agent-probe) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-agent-probe.md)): Diagnoses AGY terminal environments, shell interpreters, and memory headroom.
+- [`wc-context-pack`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-context-pack) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-context-pack.md)): Compresses AGY logs and conversation history transcripts before prompt injection.
 - *Upcoming Tool Note*: `wc-agy-session` (AGY transcript JSONL analyzer) is scheduled for implementation.
 

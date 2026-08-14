@@ -107,7 +107,7 @@ graph TD
 
 ### ⚡ Direct Activation Rules:
 1. **Zero Login / Authentication**: No login pages, remote forms, or auth barriers are required to use any skill.
-2. **Local Tool Invocation**: Skills invoke local CLI utilities from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library) or native POSIX binaries.
+2. **Local Tool Invocation**: Skills invoke local CLI utilities from [`AI-Agents-Workspace-Tools-Library`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library) or native POSIX binaries.
 3. **Instant Self-Contained Execution**: Agents directly follow the markdown instructions and execute the required commands locally without any intermediate challenge steps.
 
 ---
@@ -130,7 +130,7 @@ cp -r ~/Workspace/Tools/skills-workspace/user-skills/* ~/.gemini/antigravity-cli
 
 ## 🛠️ 5. Interconnected Tools Library Integration
 
-All skills are tightly coupled with the [**`AI-Agents-Workspace-Tools-Library`**](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library) (`41 zero-resource tools`), providing autonomous execution, DAG scheduling, JSON data transformations, and build diagnostics.
+All skills are tightly coupled with the [**`AI-Agents-Workspace-Tools-Library`**](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library) (`41 zero-resource tools`), providing autonomous execution, DAG scheduling, JSON data transformations, and build diagnostics.
 
 ```mermaid
 graph LR
@@ -139,7 +139,7 @@ graph LR
 ```
 
 - 📖 **Full Interconnection Matrix & Gap Analysis**: See [`TOOL_DEPENDENCIES_AND_GAPS.md`](TOOL_DEPENDENCIES_AND_GAPS.md)
-- 🧭 **Master Tools Operating Protocol**: See [`AGENTS.md`](file:///data/data/com.termux/files/home/Workspace/Tools/AI-Agents-Workspace-Tools-Library/AGENTS.md)
+- 🧭 **Master Tools Operating Protocol**: See [`AGENTS.md`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/AGENTS.md)
 
 ---
 

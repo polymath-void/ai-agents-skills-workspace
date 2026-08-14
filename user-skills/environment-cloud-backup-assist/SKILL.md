@@ -27,13 +27,13 @@ All backup commands execute directly in local offline-first / cloud sync mode wi
 
 ```bash
 # Direct whole-environment backup execution via wc-cloud-backup (Termux Environment)
-/data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup backup -t termux
+$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup backup -t termux
 
 # For Linux (Backs up the Linux home directory)
-/data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup backup -t linux
+$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup backup -t linux
 
 # For Windows (Backs up the Windows userfiles)
-/data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup backup -t windows
+$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup backup -t windows
 ```
 
 Or via `agy-backup`:
@@ -44,11 +44,11 @@ python3 $HOME/Termux-Cloud-Backup-Google-Drive/bin/agy-backup backup --target al
 ---
 
 ## 🛠️ Required & Associated Agent Workspace Tools
-When executing cloud backup preparation, path verification, and post-backup cleanup, activate these tools from [`AI-Agents-Workspace-Tools-Library`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library):
+When executing cloud backup preparation, path verification, and post-backup cleanup, activate these tools from [`AI-Agents-Workspace-Tools-Library`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library):
 
-- [`wc-cloud-backup`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup) ([`docs`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-cloud-backup.md)): Autonomous incremental snapshot creator, SHA-256 integrity ledger, and backup manager.
-- [`wc-termux-env`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-termux-env) ([`docs`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-termux-env.md)): Audits Termux environment variables, PATH configuration, and available disk space.
-- [`wc-manage`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-manage) ([`docs`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-manage.md)): Cleans temporary cache and transient build files before packing backup tarballs.
-- [`wc-agent-memory`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-agent-memory) ([`docs`](file:///data/data/com.termux/files/home/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-agent-memory.md)): Stores backup timestamps, SHA256 archive hashes, and restore receipts.
+- [`wc-cloud-backup`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-cloud-backup) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-cloud-backup.md)): Autonomous incremental snapshot creator, SHA-256 integrity ledger, and backup manager.
+- [`wc-termux-env`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-termux-env) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-termux-env.md)): Audits Termux environment variables, PATH configuration, and available disk space.
+- [`wc-manage`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-manage) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-manage.md)): Cleans temporary cache and transient build files before packing backup tarballs.
+- [`wc-agent-memory`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-agent-memory) ([`docs`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/docs/tools/wc-agent-memory.md)): Stores backup timestamps, SHA256 archive hashes, and restore receipts.
 
 
