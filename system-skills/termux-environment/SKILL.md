@@ -14,8 +14,8 @@ This skill provides authoritative system knowledge and execution rules for opera
 - **Environment Type**: Android Termux (Application sandbox)
 - **User ID**: `u0_a337` (Non-root application user)
 - **Prefix Path (`$PREFIX`)**: `/data/data/com.termux/files/usr`
-- **Home Directory (`$HOME`)**: `$HOME`
-- **Default Working Directory**: `$HOME/Workspace/Tools/AGY`
+- **Home Directory (`$HOME`)**: `/data/data/com.termux/files/home`
+- **Default Working Directory**: `/data/data/com.termux/files/home/AGY`
 - **Installed Hardware/API Plugins**: `com.termux.api` (v1002), `com.termux.styling` (v1000)
 
 ## Critical Execution Rules for Termux
@@ -41,4 +41,4 @@ The `com.termux.api` plugin is installed on this device (`versionCode: 1002`). Y
 
 ### 4. Background Execution & Working Directory
 - Android process lifecycle enforces memory management and background killing.
-- Working directory MUST remain inside `$HOME/Workspace/Tools/AGY`.
+- Working directory MUST remain inside `/data/data/com.termux/files/home/AGY`.

@@ -1,4 +1,4 @@
-$HOME/
+/data/data/com.termux/files/home/
 ├───.bash_history
 ├───.bashrc
 ├───.bashrc.bak

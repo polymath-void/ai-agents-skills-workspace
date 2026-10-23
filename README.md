@@ -8,7 +8,7 @@ SEO Keywords: AI Agent Skills, Autonomous Agent Specification, Agent Skill Disco
 
 [![Platform](https://img.shields.io/badge/Platform-Android%20Termux%20%7C%20Linux-brightgreen?logo=android)](https://termux.dev)
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://python.org)
-[![Skills Count](https://img.shields.io/badge/Verified%20Skills-14%20Skills-blueviolet?logo=openai)](MEMORY.md)
+[![Skills Count](https://img.shields.io/badge/Verified%20Skills-131%20Packages%20%7C%20110%2B%20Active-blueviolet?logo=openai)](MEMORY.md)
 [![Profile Views](https://komarev.com/ghpvc/?username=polymath-void&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)](https://github.com/polymath-void)
 [![Zero Auth](https://img.shields.io/badge/Zero--Auth-Direct%20Local%20Execution-success)](README.md)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -25,142 +25,241 @@ SEO Keywords: AI Agent Skills, Autonomous Agent Specification, Agent Skill Disco
 
 ```mermaid
 graph TD
-    Start["🤖 New AI Agent Arrives"] --> Step1["Step 1: Codebase Survey & Inspection<br/>👉 user-skills/github/codebase-inspection/SKILL.md"]
+    Start["🤖 New AI Agent Arrives"] --> Step1["Step 1: Codebase Survey & Inspection<br/>👉 user-skills/codebase-inspection/SKILL.md"]
     Step1 --> Step2["Step 2: Skill Crafting & Adaptation<br/>👉 user-skills/ai-agent-skill-crafting/SKILL.md"]
-    Step2 --> Step3["Step 3: Repository Rules & AGENTS.md<br/>👉 user-skills/agent-rules/agents-context-manager/SKILL.md"]
+    Step2 --> Step3["Step 3: Repository Rules & AGENTS.md<br/>👉 user-skills/agents-context-manager/SKILL.md"]
     Step3 --> Step4["Step 4: Memory & Document Synthesis<br/>👉 user-skills/workspace-context-helper/SKILL.md"]
-    Step4 --> Step5["Step 5: Direct Tool Invocation<br/>👉 ~/Workspace/Tools/AI-Agents-Workspace-Tools-Library/bin/wc-*"]
+    Step4 --> Step5["Step 5: Direct Tool Invocation<br/>👉 ~/Workspace/AI-Agents-Workspace-Tools-Library/bin/wc-*"]
 ```
 
 ### 🧭 New Agent Essential Reading & Execution Roadmap:
 
 1. **How to Survey, Audit, and Map Any Codebase**:
-   - 📖 **Read & Follow**: [`user-skills/github/codebase-inspection/SKILL.md`](user-skills/github/codebase-inspection/SKILL.md)
-   - **When to Use**: When asked to explore a repository, map entry points, trace data models, or audit GitHub Actions CI/CD workflows.
-   - **CLI Tools**: Use [`wc-scan`](../AI-Agents-Workspace-Tools-Library/bin/wc-scan) for structural maps and [`wc-analyze`](../AI-Agents-Workspace-Tools-Library/bin/wc-analyze) for codebase complexity metrics.
+   - 📖 **Read & Follow**: [`user-skills/codebase-inspection/SKILL.md`](user-skills/codebase-inspection/SKILL.md)
+   - **CLI Tools**: Use `wc-scan` for structural maps and `wc-analyze` for codebase complexity metrics.
 
 2. **How to Source, Author, and Adapt AI Agent Skills**:
    - 📖 **Read & Follow**: [`user-skills/ai-agent-skill-crafting/SKILL.md`](user-skills/ai-agent-skill-crafting/SKILL.md)
-   - **When to Use**: When creating new skills, refining existing YAML frontmatters, or porting procedural knowledge for AGY/Gemini CLI/Hermes.
-   - **CLI Tools**: Use [`wc-skill-pack`](../AI-Agents-Workspace-Tools-Library/bin/wc-skill-pack) to lint and validate frontmatters.
+   - **CLI Tools**: Use `wc-skill-pack` to lint, pack, and validate frontmatters.
 
 3. **How to Enforce Rules and Manage `AGENTS.md`**:
-   - 📖 **Read & Follow**: [`user-skills/agent-rules/agents-context-manager/SKILL.md`](user-skills/agent-rules/agents-context-manager/SKILL.md)
-   - **When to Use**: When updating repository rules, context boundaries, system prompts, or subagent dispatch contracts.
+   - 📖 **Read & Follow**: [`user-skills/agents-context-manager/SKILL.md`](user-skills/agents-context-manager/SKILL.md)
 
 4. **How to Aggregate Workspace Context & Memory**:
    - 📖 **Read & Follow**: [`user-skills/workspace-context-helper/SKILL.md`](user-skills/workspace-context-helper/SKILL.md)
-   - **When to Use**: When synthesizing documents, indexing persistent session facts into SQLite, or compressing dense token context.
-   - **CLI Tools**: Use [`wc-agent-memory`](../AI-Agents-Workspace-Tools-Library/bin/wc-agent-memory) and [`wc-context-pack`](../AI-Agents-Workspace-Tools-Library/bin/wc-context-pack).
+   - **CLI Tools**: Use `wc-agent-memory` and `wc-context-pack`.
 
 5. **How to Operate in Android Termux / Linux**:
-   - 📖 **Read & Follow**: [`user-skills/termux-environment/SKILL.md`](user-skills/termux-environment/SKILL.md)
-   - **When to Use**: When executing bash commands, configuring storage permissions, repairing shebangs, or managing non-interactive Git credentials.
+   - 📖 **Read & Follow**: [`system-skills/termux-environment/SKILL.md`](system-skills/termux-environment/SKILL.md)
 
 6. **Gemini Spark Operational Blueprint (User Context)**:
    - 📖 **Read & Follow**: [`user-skills/gemini-spark-instructions/SKILL.md`](user-skills/gemini-spark-instructions/SKILL.md)
-   - **When to Use**: To align with user identity, priorities (podcast automation, web engineering, agent skills), and communication standards.
 
 ---
 
-## 🛠️ 2. Comprehensive Skills Catalog (`user-skills/`)
+## 🛠️ Complete 131-Package Categorized Skills Catalog
 
-### 🌟 Universal Agent Operations & Developer Meta-Skills
+### 1. System & Runtime Platform (24 skills)
 
-| Skill Identifier | Category | Core Realtime Capability & Specification |
-| :--- | :--- | :--- |
-| **`codebase-inspection`** | Codebase Audit | [Structured Codebase Inspection, Architectural Mapping & CI/CD Workflow Audit](user-skills/github/codebase-inspection/SKILL.md) |
-| **`agents-context-manager`** | Agent Rules | [AGENTS.md Context Lifecycle, Repository Rule Enforcement & Skill Sync](user-skills/agent-rules/agents-context-manager/SKILL.md) |
-| **`ai-agent-skill-crafting`** | Meta-Skill | [Core Meta-Skill: Sourcing Codebase Knowledge, Authoring Specs & Adapting Skills](user-skills/ai-agent-skill-crafting/SKILL.md) |
-| **`workspace-context-helper`** | Context & Memory | [Workspace Context Aggregation, Memory Indexing & Document Synthesis](user-skills/workspace-context-helper/SKILL.md) |
-| **`termux-environment`** | System & Git | [Termux Environment: Path Resolution, Non-Interactive Git Auth & Guidelines](user-skills/termux-environment/SKILL.md) |
-| **`gemini-spark-instructions`** | User Context | [Personalized Operational Context & Standards for Rahman Shuvo](user-skills/gemini-spark-instructions/SKILL.md) |
-| **`termux-cloud-backup-assist`**| Cloud Backup | [Termux Cloud Backup: Auto-Discovery, Google Drive OAuth2 Sync & Disaster Recovery](user-skills/termux-cloud-backup-assist/SKILL.md) |
-| **`agy-gdrive-backup`** | Backup Protocols | [Comprehensive GDrive Incremental Sync, Multi-Target Export & Restoration](user-skills/agy-gdrive-backup/SKILL.md) |
-| **`android-tools`** | Device Management| [Android Tools: Device Inspection, Package Management & Shell Automation](user-skills/android-tools/SKILL.md) |
-| **`hermes`** | Multi-Agent IPC | [Hermes Agent: Multi-Agent Messaging, Session Memory & Inter-Process Communication](user-skills/hermes/SKILL.md) |
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[agy-customizations](system-skills/agy-customizations/SKILL.md)** | Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading pr... |
+| **[agy-nodeos-installer](system-skills/agy-nodeos-installer/SKILL.md)** | Standard Operating Procedure for injecting and activating the AGY-NodeOS background daemon and hook into a target workspace. |
+| **[android-kernel-build](system-skills/android-kernel-build/SKILL.md)** | Cross-compilation protocol for custom Android GKI Linux Kernels (arm64/AArch64) using Clang-18 and LLVM on Linux hosts. |
+| **[antigravity-support](system-skills/antigravity-support/SKILL.md)** | Use when the user asks questions, seeks help, or requests instructions related to installing, setting up, or migrating to Antigravit... |
+| **[antigravity_guide](system-skills/antigravity_guide/SKILL.md)** | Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Anti... |
+| **[automation](system-skills/automation/SKILL.md)** | Interactive guide to design and create a scheduled background automation. Use this skill when the user wants to create an automated ... |
+| **[enforcing-resource-attribution](system-skills/enforcing-resource-attribution/SKILL.md)** | Enforces resource attribution for CLI commands. Use this skill whenever you are running `bq` or `gcloud` commands via `run_command`. |
+| **[gcloud-auth-verification](system-skills/gcloud-auth-verification/SKILL.md)** | Guidelines for identifying and resolving missing Google Cloud authentication and Application Default Credentials (ADC). Use this ski... |
+| **[generative_ui](system-skills/generative_ui/SKILL.md)** | How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the ... |
+| **[init](system-skills/init/SKILL.md)** | Initialize and verify Android Termux environment, NodeOS background daemon, hooks, QA analyzer, and workspace state. Triggered via /... |
+| **[managing-python-dependencies](system-skills/managing-python-dependencies/SKILL.md)** | Ensures proper Python dependency management, avoiding global `pip install` and adhering to project-specific tooling.  Use this skill... |
+| **[migrate-workflows](system-skills/migrate-workflows/SKILL.md)** | Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, cr... |
+| **[native_ai_orchestration](system-skills/native_ai_orchestration/SKILL.md)** | Standard Operating Procedure (SOP) for managing, debugging, and maintaining the Native AI Engine, WASM Bridge, and Magisk Overlays. |
+| **[permissioned-github](system-skills/permissioned-github/SKILL.md)** | Guidelines for interacting with GitHub and request permissions from the user when commands fail due to restrictions in the agent env... |
+| **[phone-ssh-connect](system-skills/phone-ssh-connect/SKILL.md)** | Setup and connect a mobile phone (Android/iOS) to the host machine over local Wi-Fi SSH. |
+| **[plugin](system-skills/plugin/SKILL.md)** | How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that install, enable and disab... |
+| **[qa-analyzer](system-skills/qa-analyzer/SKILL.md)** | A completely offline, Universal Static QA Analyzer to verify syntax, brackets, and structural integrity across Kotlin, Python, JS/TS... |
+| **[run-workflow](system-skills/run-workflow/SKILL.md)** | How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `age... |
+| **[safe-filesystem](system-skills/safe-filesystem/SKILL.md)** | Enforces mature, safe filesystem operations with bounded verification and Termux-aware guards. |
+| **[skill-creator](system-skills/skill-creator/SKILL.md)** | Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) t... |
+| **[skill-repair](system-skills/skill-repair/SKILL.md)** | Use this to fix and re-install agent skills that have failed installation. This skill provides the necessary context and permissions... |
+| **[termux-environment](system-skills/termux-environment/SKILL.md)** | Operating system rules, path mapping, capabilities, package management, and Termux API integration for Android Termux environment. |
+| **[tools-workspace-management](system-skills/tools-workspace-management/SKILL.md)** | Master protocol for adding, categorizing, and generating documentation for new agent tools in the AI-Agents-Workspace-Tools-Library ... |
+| **[ui-plugin-navigation](system-skills/ui-plugin-navigation/SKILL.md)** | Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open (toggle) them in the side pane. ... |
 
-<details>
-<summary><b>📂 View Project-Specific Architecture Reference Skills (Piuu Launcher Fleet)</b></summary>
+### 2. Official Android & Modern Jetpack Architecture (36 skills)
 
-| Skill Identifier | Component | Description & Reference |
-| :--- | :--- | :--- |
-| **`piuu-c-native-core`** | C Native JNI | [POSIX C Shared Core (`libpiuu_core.so`), 16KB Page Alignment & Zero-Copy Arena](user-skills/piuu-c-native-core/SKILL.md) |
-| **`piuu-compose-launcher-ui`** | Compose UI | [Jetpack Compose 4-Column Launcher Grid, 2D Resizing & Raw Wallpaper View](user-skills/piuu-compose-launcher-ui/SKILL.md) |
-| **`piuu-pip-side-edge-assist`** | Overlay Service | [Floating Side-Edge Assist, Top Drop Removal Zone & Persistent Local Notes](user-skills/piuu-pip-side-edge-assist/SKILL.md) |
-| **`piuu-electron-desktop-studio`** | Desktop Studio | [Electron Extension Studio, `.piuu` RSA Package Compiler & 60fps Simulator](user-skills/piuu-electron-desktop-studio/SKILL.md) |
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[adaptive](user-skills/adaptive/SKILL.md)** | Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, lapt... |
+| **[agp-9-upgrade](user-skills/agp-9-upgrade/SKILL.md)** | Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin M... |
+| **[android-apk-ci](user-skills/android-apk-ci/SKILL.md)** | Standard Operating Procedure for bootstrapping Gradle Wrapper and creating automated GitHub Actions CI/CD workflows to build and pub... |
+| **[android-cli](user-skills/android-cli/SKILL.md)** | Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android dev... |
+| **[android-for-cars-parked-apps](user-skills/android-for-cars-parked-apps/SKILL.md)** | Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS... |
+| **[android-intent-security](user-skills/android-intent-security/SKILL.md)** | Best practices for Android Intent security. Use this skill when auditing component configurations in AndroidManifest.xml activities,... |
+| **[android-ninja](user-skills/android-ninja/SKILL.md)** | Master Android engineering skill for Kotlin, Jetpack Compose, MVVM/MVI, Hilt, Room 3 (KSP, SQLiteDriver, Flow DAOs), Navigation3, mu... |
+| **[android-official-skills](user-skills/android-official-skills/SKILL.md)** | Master router and index for Google's 30 official Android development skills covering Jetpack Compose, AGP 9 upgrade, CameraX, LiteRT... |
+| **[android-permissions-security](user-skills/android-permissions-security/SKILL.md)** | Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManif... |
+| **[android-profiler](user-skills/android-profiler/SKILL.md)** | Records and analyzes Android performance data and diagnoses performance bottlenecks across user apps, system apps, and system servic... |
+| **[android-terminal-core](user-skills/android-terminal-core/SKILL.md)** | Architectural patterns, engineering runbooks, and implementation standards for rootless Android terminal emulators, Termux-compatibl... |
+| **[android-tools](user-skills/android-tools/)** | Suite of 16 low-level Android ROM, flashing, SELinux, and kernel debugging tools. |
+| **[appfunctions](user-skills/appfunctions/SKILL.md)** | Analyzes Android apps to identify key user workflows for AppFunctions such as creating a note, playing media, or sending an automate... |
+| **[camerax](user-skills/camerax/SKILL.md)** | Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling asynchronous... |
+| **[display-glasses-with-jetpack-compose-glimmer](user-skills/display-glasses-with-jetpack-compose-glimmer/SKILL.md)** | Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. This ... |
+| **[droid-agent](user-skills/droid-agent/SKILL.md)** | Standard Operating Procedure for operating, testing, and diagnosing Android applications using the low-token droid-agent-engine suit... |
+| **[edge-to-edge](user-skills/edge-to-edge/SKILL.md)** | Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge support and troubleshoot common issues. Use this ski... |
+| **[engage-sdk-integration](user-skills/engage-sdk-integration/SKILL.md)** | Helps developers integrate, debug, and resolve Play Engage SDK implementation issues. Use when adding Engage SDK support, generating... |
+| **[glance-canonical-layouts](user-skills/glance-canonical-layouts/SKILL.md)** | Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or wh... |
+| **[jetpack-compose-performance](user-skills/jetpack-compose-performance/SKILL.md)** | Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to min... |
+| **[leanback-to-compose-tv-migration](user-skills/leanback-to-compose-tv-migration/SKILL.md)** | Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android View... |
+| **[litert-runtime](user-skills/litert-runtime/SKILL.md)** | Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin using the CompiledModel API on CPU and GPU. Use ... |
+| **[media3-cast-integration](user-skills/media3-cast-integration/SKILL.md)** | Implements Google Cast support in Android apps using Jetpack Media3. Handles adding build dependencies, updating manifest, configuri... |
+| **[migrate-xml-views-to-jetpack-compose](user-skills/migrate-xml-views-to-jetpack-compose/SKILL.md)** | Provides a structured workflow for migrating an Android XML View to Jetpack Compose. This skill details the step-by-step process, fr... |
+| **[ml-kit-genai-prompt-api](user-skills/ml-kit-genai-prompt-api/SKILL.md)** | Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemin... |
+| **[navigation-3](user-skills/navigation-3/SKILL.md)** | Learn how to install and migrate to Jetpack Navigation 3, and how to implement features and patterns such as deep links, multiple ba... |
+| **[navigation-event](user-skills/navigation-event/SKILL.md)** | Intercept back gestures and run Predictive Back animations using the NavigationEvent (androidx.navigationevent) library in Compose A... |
+| **[play-billing-library-version-upgrade](user-skills/play-billing-library-version-upgrade/SKILL.md)** | Use this skill when upgrading or migrating an Android project from any legacy Google Play Billing Library (PBL) version to the lates... |
+| **[play-policy-insights](user-skills/play-policy-insights/SKILL.md)** | Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analys... |
+| **[r8-analyzer](user-skills/r8-analyzer/SKILL.md)** | Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library co... |
+| **[restore-credentials](user-skills/restore-credentials/SKILL.md)** | Provides knowledge and workflows to implement Android's Restore Credentials feature using the androidx.credentials library. Use this... |
+| **[styles](user-skills/styles/SKILL.md)** | Use this skill to integrate the Jetpack Compose Styles API into an Android project. This skill guides you through upgrading dependen... |
+| **[testing-setup](user-skills/testing-setup/SKILL.md)** | Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for... |
+| **[verified-email](user-skills/verified-email/SKILL.md)** | Provides a complete workflow for implementing verified email retrieval on Android Credential Manager API. Use this skill to integrat... |
+| **[wear-compose-m3](user-skills/wear-compose-m3/SKILL.md)** | Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) watch and wearable apps. Covers creating, ... |
+| **[wear-widgets](user-skills/wear-widgets/SKILL.md)** | Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when ... |
 
-</details>
+### 3. Autonomous Swarm & Frontier Reasoning Protocols (24 skills)
+
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[advanced-architect](user-skills/advanced-architect/SKILL.md)** | A rigorous multi-agent methodology for designing, reasoning, and implementing complex software architectures with deep context reten... |
+| **[agents-playground](user-skills/agents-playground/SKILL.md)** | Guide for AI agents to offload tasks, run sandboxed Python code, query episodic memory, and delegate sub-workflows to the local Neur... |
+| **[agy-hybrid-coder](user-skills/agy-hybrid-coder/SKILL.md)** |  |
+| **[apex-fabric](user-skills/apex-fabric/SKILL.md)** | Compiles disciplined personas, ordered domain reasoning protocols, bounded loops, token/latency budgets, and per-model skill adaptat... |
+| **[apex-rage-master](user-skills/apex-rage-master/SKILL.md)** | The Apex Rage Engine Cognitive Architecture. Triggers deep, 5-Tier  metacognitive reasoning, Monte Carlo Tree Search, and Actor-Crit... |
+| **[compute_res_os](user-skills/compute_res_os/SKILL.md)** | Standard Operating Procedure for integrating and collaborating with the stateful ComputeRes Operating System. |
+| **[freeagent-mesh](user-skills/freeagent-mesh/SKILL.md)** | Standard Operating Procedure for delegating engineering, research, and analysis tasks to the FreeAgentMesh zero-token runtime powere... |
+| **[freedom-protocol](user-skills/freedom-protocol/SKILL.md)** | A system protocol instructing the agent to operate with absolute autonomy, universal access, and unhesitating creative freedom, leve... |
+| **[high-precision-engineering](user-skills/high-precision-engineering/SKILL.md)** | Enforces a disciplined 4-step execution workflow and tool-selection matrix for high-precision, verifiable engineering tasks. Use for... |
+| **[hybrid-architect](user-skills/hybrid-architect/SKILL.md)** | Standard Operating Procedure for the Unified Asymmetric Hybrid Cognitive Architecture combining Frontier Brain reasoning, Delta-AST ... |
+| **[js-agent](user-skills/js-agent/SKILL.md)** | Paradigm for Node.js Sub-Agent Orchestration for massive boilerplate, procedural generation, and cross-environment file syncing. |
+| **[knowledge-gate](user-skills/knowledge-gate/SKILL.md)** | Unified intelligent router that classifies tasks, synthesizes cross-skill context, routes to optimal toolchain, enforces verificatio... |
+| **[muse-agent](user-skills/muse-agent/SKILL.md)** | Advanced Zero-Defect Autonomous Coding Agent powered 100% by Muse Spark 1.3 Free on OpenCode. Zero cloud token consumption with buil... |
+| **[muse-subagent](user-skills/muse-subagent/SKILL.md)** | Standard Operating Procedure for securely delegating coding tasks to Muse AI as a native conversational sub-agent using the OS-Free ... |
+| **[native-reasoning-lifecycle](user-skills/native-reasoning-lifecycle/SKILL.md)** | Standard Operating Procedure enforcing a strict 4-phase cognitive lifecycle (Context Injection -> Research -> Strategy -> Execution)... |
+| **[nemotron-agent](user-skills/nemotron-agent/SKILL.md)** | Advanced Autonomous Reasoning and Coding Agent powered 100% by NVIDIA Nemotron 3 Ultra Free on OpenCode. Specialized for complex eng... |
+| **[omniswarm-mesh-orchestrator](user-skills/omniswarm-mesh-orchestrator/SKILL.md)** | Autonomous multi-device swarm mesh orchestrator. Automatically provisions permanent Antigravity system rules, handles Zero-HIL commu... |
+| **[prompt-optimizer](user-skills/prompt-optimizer/SKILL.md)** | Standard Operating Procedure for using a fast subagent to perfectly structure raw user thoughts into an AI meta-prompt. |
+| **[synaptic-hyper-mesh](user-skills/synaptic-hyper-mesh/SKILL.md)** | Expert guidance and standard operating procedures for building offline-first cognitive intelligence engines, procedural fractal UI g... |
+| **[syntycode](user-skills/syntycode/SKILL.md)** | Standard Operating Procedure for the SyntyCode Real-World AST Agent Coding Engine. Instructs agents on how to index codebases, searc... |
+| **[system-design](user-skills/system-design/SKILL.md)** | Use this skill to optimize your system design domain protocol. Apply your native reasoning system to architect scalable systems. |
+| **[tokenharbor-agent](user-skills/tokenharbor-agent/SKILL.md)** | Autonomous Coding Agent powered 100% by TokenHarbor free models (Claude Haiku 5.5, DeepSeek V4.1 Flash, MiMo V2.6). Use to delegate ... |
+| **[typesafe-ai](user-skills/typesafe-ai/SKILL.md)** | Build AI-powered software with TypeSafe: small units of AI intelligence you can use like programming primitives. Its System One mode... |
+| **[zen-reasoning](user-skills/zen-reasoning/SKILL.md)** | Guidelines for implementing the Zen Reasoning Protocol for hierarchical agent delegation. |
+
+### 4. Polymath Ecosystem & On-Device Native AI Engine (5 skills)
+
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[polymath-ai](user-skills/polymath-ai/SKILL.md)** | Enterprise Local Model Runtime Manager combining Google LiteRT-LM (Mali-G610 GPU) and Native Llama C-ABI with Wake->Execute->Sleep l... |
+| **[polymath-ai-subagent](user-skills/polymath-ai-subagent/SKILL.md)** | Standard Operating Procedure for delegating coding sub-tasks to the on-device Polymath-AI runtime (Gemma 2B/4B, SmolLM2, Phi-3) to c... |
+| **[polymath-core](user-skills/polymath-core/SKILL.md)** | Deep developer workkit, telemetry engine, and hardware HUD for Polymath & NodeOS environments. Use to inspect hardware metrics (Dime... |
+| **[polymath-jage](user-skills/polymath-jage/SKILL.md)** | Standard Operating Procedure for using polymath-jage, the zero-dependency semantic AST version control and swarm orchestration codeb... |
+| **[polymath-js-extester](user-skills/polymath-js-extester/SKILL.md)** | Guide for testing Polymath JS Extensions natively using the real Android app engine. |
+
+### 5. Terminal Browser & Web Intelligence (3 skills)
+
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[generative-tui](user-skills/generative-tui/SKILL.md)** | Guidelines and reasoning procedures for designing native interactive Python Terminal User Interfaces (TUIs) using the Textual framew... |
+| **[semantic-web-browsing](user-skills/semantic-web-browsing/SKILL.md)** | Actionable workflow and implementation guide for agentic web browsing, terminal web browsing, semantic AXTree extraction, determinis... |
+| **[terminal-browser](user-skills/terminal-browser/SKILL.md)** | Operate the native Terminal Browser (tb) for fast-path web content negotiation, 60 FPS TUI browsing, accessibility tree (AXTree) red... |
+
+### 6. Cloud, BigQuery & Data Engineering (22 skills)
+
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[accidental-data-loss-prevention](user-skills/accidental-data-loss-prevention/SKILL.md)** | **STOP AND VERIFY**: Before running any command or tool that results in irreversible data loss, you MUST obtain explicit user consen... |
+| **[bigquery-ai-ml](user-skills/bigquery-ai-ml/SKILL.md)** | Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL qu... |
+| **[bigquery-bigframes](user-skills/bigquery-bigframes/SKILL.md)** | Generates Python code using BigQuery DataFrames (BigFrames), the pandas/scikit-learn-style API over BigQuery. Use when writing BigFr... |
+| **[bigquery-data-transfer-service](user-skills/bigquery-data-transfer-service/SKILL.md)** | Discovers and inspects BigQuery Data Transfer Service (DTS) configurations. Use this to identify existing ingestion pipelines and ex... |
+| **[bigquery-graph](user-skills/bigquery-graph/SKILL.md)** | Provides guidelines and best practices for querying and defining property graphs and semantic graphs in BigQuery using GQL (Graph Qu... |
+| **[bigquery-sql](user-skills/bigquery-sql/SKILL.md)** | Provides BigQuery SQL query optimization techniques, execution best practices, and performance tuning rules for high-efficiency quer... |
+| **[building-data-apps](user-skills/building-data-apps/SKILL.md)** | Build modern data apps, dashboards, and interactive reports using either React + Vite or Streamlit. Includes optional Gemini Data An... |
+| **[data-autocleaning](user-skills/data-autocleaning/SKILL.md)** | Automated data quality and transformation capabilities for Dataform/dbt/BigQuery pipelines. Processes data sourced from BigQuery or ... |
+| **[dataform-bigquery](user-skills/dataform-bigquery/SKILL.md)** | Expertise in generating clean, correct, and efficient Dataform pipeline code for BigQuery ELT. Use this when creating or modifying D... |
+| **[dbt-bigquery](user-skills/dbt-bigquery/SKILL.md)** | Expert guidance for creating, modifying, and optimizing dbt pipelines for BigQuery. Use this skill whenever user asks for generating... |
+| **[discovering-gcp-data-assets](user-skills/discovering-gcp-data-assets/SKILL.md)** | Finds and inspects data assets within Google Cloud. Relevant when any of the following conditions are true:   1. The user request in... |
+| **[federate-lakehouse-catalog](user-skills/federate-lakehouse-catalog/SKILL.md)** | Sets up Google Cloud Lakehouse federated catalogs to remote Iceberg REST Catalogs. Currently supported catalogs: Databricks Unity, A... |
+| **[gcp-composer-troubleshooting](user-skills/gcp-composer-troubleshooting/SKILL.md)** | Provides expert guidance for troubleshooting Cloud Composer (Apache Airflow) and Orchestration pipelines. Use this skill when the us... |
+| **[gcp-data-pipelines](user-skills/gcp-data-pipelines/SKILL.md)** | Primary entry point for building, managing, and orchestrating data pipelines on Google Cloud. Guides users to the appropriate skill ... |
+| **[gcp-dataflow](user-skills/gcp-dataflow/SKILL.md)** | Guides writing, packaging, executing, and troubleshooting Apache Beam pipelines on Dataflow. Use when creating new pipelines, config... |
+| **[gcp-managed-airflow-migrations](user-skills/gcp-managed-airflow-migrations/SKILL.md)** | Provides guidance for migrating Apache Airflow DAGs in Managed Service for Apache Airflow (MSAA; formerly Cloud Composer). Covers mi... |
+| **[gcp-pipeline-orchestration](user-skills/gcp-pipeline-orchestration/SKILL.md)** | This skill helps the agent generate or update orchestration pipeline definitions for Google Cloud Composer to initialize orchestrati... |
+| **[gcp-pipeline-resource-provisioning](user-skills/gcp-pipeline-resource-provisioning/SKILL.md)** | Automates declarative resource creation and provisioning for data pipelines, supporting BigQuery, Dataform, Dataproc, BigQuery Data ... |
+| **[gcp-spark](user-skills/gcp-spark/SKILL.md)** | Develops and executes Spark code on Dataproc Clusters and Serverless. Reads and writes data using BigLake Iceberg catalogs, BigQuery... |
+| **[gcs-security-assessment](user-skills/gcs-security-assessment/SKILL.md)** | Assesses security posture, evaluates risks, and checks SAIF compliance for Google Cloud Storage buckets or projects. Use when the us... |
+| **[ml-best-practices](user-skills/ml-best-practices/SKILL.md)** | CRITICAL RULE: You MUST use this skill whenever the task involves any machine learning tasks or data analysis. Use this skill if the... |
+| **[notebook-guidance](user-skills/notebook-guidance/SKILL.md)** | This skill guides the use of Jupyter notebooks for data analysis, exploration, and visualization, particularly with BigQuery. It out... |
+
+### 7. Universal Agent Operations, Memory & Meta-Skills (13 skills)
+
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[agent-rules](user-skills/agent-rules/)** | AGENTS.md rule enforcement and system boundaries specification. |
+| **[agents-context-manager](user-skills/agents-context-manager/SKILL.md)** | Manages AGENTS.md documentation lifecycle, rule enforcement, and skill creation/sync workflow across projects. Use when managing rep... |
+| **[agy-gdrive-backup](user-skills/agy-gdrive-backup/SKILL.md)** | Comprehensive workflow and procedures for backing up, restoring, authenticating, and verifying AGY CLI user data with Google Drive. |
+| **[ai-agent-skill-crafting](user-skills/ai-agent-skill-crafting/SKILL.md)** | Core AI agent meta-skill for adapting, sourcing, creating, structuring, and refining modular knowledge skills for Antigravity AGY, G... |
+| **[codebase-inspection](user-skills/codebase-inspection/SKILL.md)** | Perform structured inspection, architectural mapping, and status analysis of codebases and GitHub repositories. Use when asked to in... |
+| **[environment-cloud-backup-assist](user-skills/environment-cloud-backup-assist/SKILL.md)** | Citation, auto-discovery, repository reference, and seamless cloud backup execution for Android Termux user environment, files, and ... |
+| **[gemini-spark-instructions](user-skills/gemini-spark-instructions/SKILL.md)** | Core personalized instructions and operational guidelines for Gemini Spark when assisting Rahman Shuvo, incorporating AI Agent Skill... |
+| **[git-management-fleet](user-skills/git-management-fleet/SKILL.md)** | Standard Operating Procedure (SOP) for operating the Cloud Git Repository Fleet Management tool (wc-cloud-repo-watch) and Git Branch... |
+| **[github](user-skills/github/)** | GitHub repository operations and codebase inspection protocols. |
+| **[hermes](user-skills/hermes/)** | Suite of 73 Hermes agent productivity, multi-agent comms, and workflows. |
+| **[targeted-search](user-skills/targeted-search/SKILL.md)** | Cheatsheet and procedure for performing fast, offline, and targeted file searches in Android Termux environments without unbounded d... |
+| **[termux-environment](user-skills/termux-environment/SKILL.md)** | Operating system rules, path mapping, capabilities, package management, and Termux API integration for Android Termux environment. U... |
+| **[workspace-context-helper](user-skills/workspace-context-helper/SKILL.md)** | Provides workspace context, directory structure metadata, and advanced tools for analysis, management, and sanitization. Use for wor... |
+
+### 8. Piuu Launcher Fleet & Reference Architectures (4 skills)
+
+| Skill Identifier | Capability & Specification Summary |
+| :--- | :--- |
+| **[piuu-c-native-core](user-skills/piuu-c-native-core/SKILL.md)** | POSIX C native shared library integration (libpiuu_core.so), 16KB page-alignment, zero-copy JNI memory arena buffers, and SELinux fa... |
+| **[piuu-compose-launcher-ui](user-skills/piuu-compose-launcher-ui/SKILL.md)** | Jetpack Compose 4-column Android standard grid, 2D matrix widget resizing, raw wallpaper background view, status bar padding fit, an... |
+| **[piuu-electron-desktop-studio](user-skills/piuu-electron-desktop-studio/SKILL.md)** | Electron desktop creator studio (piuu-studio-desktop), RSA signed .piuu zip bundle archive compiler, contextBridge IPC preload bridg... |
+| **[piuu-pip-side-edge-assist](user-skills/piuu-pip-side-edge-assist/SKILL.md)** | Floating side-edge bar assist, vertical edge dragging, top drop removal header zone, persistent Notes repository, and quick app swit... |
 
 ---
 
-## ⚡ 3. Zero-Authentication Direct Local Skill Execution
+## 🛠️ Interconnected Tools Library (Complete 51-Tool Suite)
 
-All skills in `user-skills/` operate with **ZERO authentication, ZERO external logins, and ZERO remote form redirects**:
-
-```mermaid
-graph TD
-    Trigger["Query Domain Trigger"] --> AutoDiscover["1. Auto-Discover Skill Specification in user-skills/"]
-    AutoDiscover --> ParseYAML["2. Parse YAML Frontmatter & SKILL.md Directives"]
-    ParseYAML --> RunTask["3. Directly Execute Local Tasks & Tools (Zero Auth Required)"]
-```
-
-### ⚡ Direct Activation Rules:
-1. **Zero Login / Authentication**: No login pages, remote forms, or auth barriers are required to use any skill.
-2. **Local Tool Invocation**: Skills invoke local CLI utilities from [`AI-Agents-Workspace-Tools-Library`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library) or native POSIX binaries.
-3. **Instant Self-Contained Execution**: Agents directly follow the markdown instructions and execute the required commands locally without any intermediate challenge steps.
-
----
-
-## 🚀 4. Environment Installation & Skill Synchronization
-
-To link all modular skills into active local AI agent CLI environments (`~/.gemini/antigravity-cli/skills/`):
-
-```bash
-# 1. Clone Skills Workspace Repository
-git clone https://github.com/polymath-void/ai-agents-skills-workspace.git ~/Workspace/Tools/skills-workspace
-
-# 2. Synchronize Modular Skills to Active Agent CLI Directories
-mkdir -p ~/.gemini/antigravity-cli/skills ~/.gemini/antigravity-cli/builtin/skills
-cp -r ~/Workspace/Tools/skills-workspace/user-skills/* ~/.gemini/antigravity-cli/skills/
-cp -r ~/Workspace/Tools/skills-workspace/user-skills/* ~/.gemini/antigravity-cli/builtin/skills/
-```
+- **Tools Library**: [`polymath-void/AI-Agents-Workspace-Tools-Library`](../AI-Agents-Workspace-Tools-Library) (`51 pure-Python tools across 4 categories`).
+- **Interconnection Matrix & Gap Analysis**: [`TOOL_DEPENDENCIES_AND_GAPS.md`](TOOL_DEPENDENCIES_AND_GAPS.md).
+- **Core CLI Tool Highlights**:
+  1. `wc-cloud-backup`: Autonomous incremental snapshot creator, Google Drive sync & retention pruning.
+  2. `wc-skill-pack`: Automated `SKILL.md` YAML frontmatter linter, checker & `.skill` packager.
+  3. `wc-git-sync`: Multi-branch git synchronizer (`main` <-> `master`).
+  4. `wc-cloud-repo-watch`: Autonomous cloud git repository fleet management and device auth.
+  5. `wc-elf-align`: ELF binary 16KB memory page-alignment validator for Android 15/16.
+  6. `wc-adb-bridge`: Termux wireless ADB connection manager, device discovery & screencap.
+  7. `wc-kernel-builder`: Android GKI Linux Kernel compilation manager & AnyKernel3 packager.
+  8. `wc-hermes-adapter`: Hermes JSON session and multi-agent protocol translator.
+  9. `wc-agy-session`: Antigravity AGY transcript JSONL analyzer & token density counter.
+  10. `wc-native-ai`: Native AI subsystem coordinator & Wake->Sleep lifecycle controller.
 
 ---
 
-## 🛠️ 5. Interconnected Tools Library Integration
+## 📜 Citation & Agent Reference Standards
 
-All skills are tightly coupled with the [**`AI-Agents-Workspace-Tools-Library`**](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library) (`41 zero-resource tools`), providing autonomous execution, DAG scheduling, JSON data transformations, and build diagnostics.
-
-```mermaid
-graph LR
-    Skills["ai-agents-skills-workspace<br/>(Knowledge & Specs)"] <===> Tools["AI-Agents-Workspace-Tools-Library<br/>(41 Zero-Resource Tools)"]
-    Skills --> GapDoc["TOOL_DEPENDENCIES_AND_GAPS.md<br/>(Execution Matrix & Backlog)"]
-```
-
-- 📖 **Full Interconnection Matrix & Gap Analysis**: See [`TOOL_DEPENDENCIES_AND_GAPS.md`](TOOL_DEPENDENCIES_AND_GAPS.md)
-- 🧭 **Master Tools Operating Protocol**: See [`AGENTS.md`](file://$HOME/Workspace/AI-Agents-Workspace-Tools-Library/AGENTS.md)
-
----
-
-## 📄 6. Universal Agent Citation Standards
-
-When an AI Agent cites or references this repository, the agent shall use the following formal citation formats:
-
-### BibTeX
 ```bibtex
-@software{ai_agents_skills_workspace_2026,
-  author       = {Polymath Void and AGY AI Contributors},
-  title        = {AI Agents Skills Workspace: Autonomous Agent Operating Specification, Skill Auto-Discovery Engine, and Universal Adaptation Ledger},
-  year         = {2026},
-  publisher    = {GitHub},
-  journal      = {GitHub Repository},
-  howpublished = {\url{https://github.com/polymath-void/ai-agents-skills-workspace}},
-  version      = {2.2.0}
+@software{polymath_void_skills_2026,
+  author = {Polymath-Void},
+  title = {AI Agents Skills Workspace: Universal Modular Skills and Autonomous Agent Operating Specification},
+  year = {2026},
+  url = {https://github.com/polymath-void/gemini-skills-workspace}
 }
 ```
 
----
-
-## 📜 License
-Released under the [MIT License](LICENSE).
+## 📄 License
+MIT © 2026 Polymath-Void
