@@ -3,13 +3,13 @@
 ## 📌 Project Overview
 * **Repository**: [`polymath-void/gemini-skills-workspace`](https://github.com/polymath-void/gemini-skills-workspace)
 * **Primary Target**: Centralized modular skills, rules, and integration capabilities workspace for Antigravity AGY, Gemini CLI, Hermes, and custom AI agents.
-* **Version**: `v3.1.0` (Comprehensive 135-Package Synchronized Ecosystem)
+* **Version**: `v3.2.0` (Comprehensive 146-Package Synchronized Ecosystem)
 
 ---
 
 ## 🛠️ High-Valued Realtime Problem-Solving Skills Catalog
 
-The repository contains **135 total skill packages** organized into **`system-skills/` (24 packages)** and **`user-skills/` (111 packages)** spanning 8 core domains:
+The repository contains **146 total skill packages** organized into **`system-skills/` (24 packages)** and **`user-skills/` (122 packages)** spanning 8 core domains:
 
 1. **System & Runtime Platform (24 skills)**: Antigravity builtins, NodeOS installer, Termux environment, QA analyzer, safe filesystem, automation, workflow migration, and service daemons.
 2. **Official Android & Modern Jetpack Architecture (35 skills)**: Google's official Android developer skill suite, Android Ninja master architecture, Navigation 3, Compose styles, edge-to-edge, LiteRT on-device inference, and Droid Agent.
@@ -17,7 +17,7 @@ The repository contains **135 total skill packages** organized into **`system-sk
 4. **Polymath Ecosystem & Native AI Engine (5 skills)**: Polymath Core telemetry & hardware HUD, Polymath-AI runtime, on-device subagent delegation, Jage semantic AST VCS, and JS extester.
 5. **Terminal Browser & Web Intelligence (3 skills)**: Terminal Browser fast-path content negotiation, semantic AXTree pruning, and generative TUI.
 6. **Cloud, BigQuery & Data Engineering (23 skills)**: BigQuery ML, BigFrames, DTS, Graph, Dataform, dbt, Cloud Composer troubleshooting, Dataflow Beam, Spark, and accidental data loss prevention.
-7. **Universal Agent Operations, Memory & Meta-Skills (17 skills)**: Skill crafting, AgentSkills open standard (`agentskills-spec`), MCP server builder (`mcp-builder`), Gemini async PR review & behavioral evals, codebase inspection, AGENTS.md lifecycle, workspace context helper, cloud backup assistance, and Hermes suite.
+7. **Universal Agent Operations, Memory & Meta-Skills (28 skills)**: Skill crafting, AgentSkills open standard (`agentskills-spec`), MCP server builder (`mcp-builder`), full Gemini CLI skills suite (`gemini-agent-tui`, `gemini-async-pr-review`, `gemini-behavioral-evals`, `gemini-ci`, `gemini-code-reviewer`, `gemini-docs-changelog`, `gemini-docs-writer`, `gemini-github-issue-creator`, `gemini-pr-address-comments`, `gemini-pr-creator`, `gemini-review-duplication`, `gemini-string-reviewer`, `gemini-tui-tester`), codebase inspection, AGENTS.md lifecycle, workspace context helper, cloud backup assistance, and Hermes suite.
 8. **Piuu Launcher Fleet & Reference Architectures (4 skills)**: C native core, Compose launcher UI, electron desktop studio, and PiP side-edge assist.
 
 ---

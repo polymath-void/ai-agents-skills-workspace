@@ -8,7 +8,7 @@ SEO Keywords: AI Agent Skills, Autonomous Agent Specification, Agent Skill Disco
 
 [![Platform](https://img.shields.io/badge/Platform-Android%20Termux%20%7C%20Linux-brightgreen?logo=android)](https://termux.dev)
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://python.org)
-[![Skills Count](https://img.shields.io/badge/Verified%20Skills-135%20Packages%20%7C%20114%2B%20Active-blueviolet?logo=openai)](MEMORY.md)
+[![Skills Count](https://img.shields.io/badge/Verified%20Skills-146%20Packages%20%7C%20125%2B%20Active-blueviolet?logo=openai)](MEMORY.md)
 [![Profile Views](https://komarev.com/ghpvc/?username=polymath-void&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)](https://github.com/polymath-void)
 [![Zero Auth](https://img.shields.io/badge/Zero--Auth-Direct%20Local%20Execution-success)](README.md)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -57,7 +57,7 @@ graph TD
 
 ---
 
-## 🛠️ Complete 131-Package Categorized Skills Catalog
+## 🛠️ Complete 146-Package Categorized Skills Catalog
 
 ### 1. System & Runtime Platform (24 skills)
 
@@ -203,7 +203,7 @@ graph TD
 | **[ml-best-practices](user-skills/ml-best-practices/SKILL.md)** | CRITICAL RULE: You MUST use this skill whenever the task involves any machine learning tasks or data analysis. Use this skill if the... |
 | **[notebook-guidance](user-skills/notebook-guidance/SKILL.md)** | This skill guides the use of Jupyter notebooks for data analysis, exploration, and visualization, particularly with BigQuery. It out... |
 
-### 7. Universal Agent Operations, Memory & Meta-Skills (17 skills)
+### 7. Universal Agent Operations, Memory & Meta-Skills (28 skills)
 
 | Skill Identifier | Capability & Specification Summary |
 | :--- | :--- |
@@ -214,9 +214,20 @@ graph TD
 | **[ai-agent-skill-crafting](user-skills/ai-agent-skill-crafting/SKILL.md)** | Core AI agent meta-skill for adapting, sourcing, creating, structuring, and refining modular knowledge skills for Antigravity AGY, G... |
 | **[codebase-inspection](user-skills/codebase-inspection/SKILL.md)** | Perform structured inspection, architectural mapping, and status analysis of codebases and GitHub repositories. Use when asked to in... |
 | **[environment-cloud-backup-assist](user-skills/environment-cloud-backup-assist/SKILL.md)** | Citation, auto-discovery, repository reference, and seamless cloud backup execution for Android Termux user environment, files, and ... |
+| **[gemini-agent-tui](user-skills/gemini-agent-tui/SKILL.md)** | Automate and interact with Gemini CLI TUI sessions in tmux for interactive terminal testing and verification. |
 | **[gemini-async-pr-review](user-skills/gemini-async-pr-review/SKILL.md)** | Start an asynchronous Pull Request review, run background preflight checks, or check the status of an async PR review using ephemeral git worktrees and headless Gemini CLI worker agents. |
 | **[gemini-behavioral-evals](user-skills/gemini-behavioral-evals/SKILL.md)** | Guidance for creating, running, fixing, and promoting behavioral evaluations (evals) for AI agents. Use when verifying agent decision logic, tool selection, or prompt steering. |
+| **[gemini-ci](user-skills/gemini-ci/SKILL.md)** | Guidelines for running, debugging, and verifying CI checks, preflight builds, and automated workflows in Gemini CLI repositories. |
+| **[gemini-code-reviewer](user-skills/gemini-code-reviewer/SKILL.md)** | Conduct professional code reviews for local changes (staged or working tree) and remote Pull Requests focusing on correctness and standards. |
+| **[gemini-docs-changelog](user-skills/gemini-docs-changelog/SKILL.md)** | Generate and maintain release changelogs and documentation summaries from commits and PRs. |
+| **[gemini-docs-writer](user-skills/gemini-docs-writer/SKILL.md)** | Author and update technical documentation following Gemini CLI repository style, clarity, and structure guidelines. |
+| **[gemini-github-issue-creator](user-skills/gemini-github-issue-creator/SKILL.md)** | Create well-structured, actionable GitHub issues with reproduction steps, context, and labels. |
+| **[gemini-pr-address-comments](user-skills/gemini-pr-address-comments/SKILL.md)** | Systematically inspect, resolve, and respond to Pull Request review comments and requested changes. |
+| **[gemini-pr-creator](user-skills/gemini-pr-creator/SKILL.md)** | Prepare, verify, and format Pull Requests with clear summaries, test plans, and repository-compliant descriptions. |
+| **[gemini-review-duplication](user-skills/gemini-review-duplication/SKILL.md)** | Detect and consolidate duplicated code, logic, and utilities during code reviews and refactoring. |
 | **[gemini-spark-instructions](user-skills/gemini-spark-instructions/SKILL.md)** | Core personalized instructions and operational guidelines for Gemini Spark when assisting Rahman Shuvo, incorporating AI Agent Skill... |
+| **[gemini-string-reviewer](user-skills/gemini-string-reviewer/SKILL.md)** | Audit and refine user-facing strings, error messages, and CLI copy for clarity, consistency, and tone. |
+| **[gemini-tui-tester](user-skills/gemini-tui-tester/SKILL.md)** | Test and verify interactive terminal UI (TUI) components and keybinding flows. |
 | **[git-management-fleet](user-skills/git-management-fleet/SKILL.md)** | Standard Operating Procedure (SOP) for operating the Cloud Git Repository Fleet Management tool (wc-cloud-repo-watch) and Git Branch... |
 | **[github](user-skills/github/)** | GitHub repository operations and codebase inspection protocols. |
 | **[hermes](user-skills/hermes/)** | Suite of 73 Hermes agent productivity, multi-agent comms, and workflows. |
