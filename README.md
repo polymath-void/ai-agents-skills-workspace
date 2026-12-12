@@ -8,7 +8,7 @@ SEO Keywords: AI Agent Skills, Autonomous Agent Specification, Agent Skill Disco
 
 [![Platform](https://img.shields.io/badge/Platform-Android%20Termux%20%7C%20Linux-brightgreen?logo=android)](https://termux.dev)
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://python.org)
-[![Skills Count](https://img.shields.io/badge/Verified%20Skills-131%20Packages%20%7C%20110%2B%20Active-blueviolet?logo=openai)](MEMORY.md)
+[![Skills Count](https://img.shields.io/badge/Verified%20Skills-135%20Packages%20%7C%20114%2B%20Active-blueviolet?logo=openai)](MEMORY.md)
 [![Profile Views](https://komarev.com/ghpvc/?username=polymath-void&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)](https://github.com/polymath-void)
 [![Zero Auth](https://img.shields.io/badge/Zero--Auth-Direct%20Local%20Execution-success)](README.md)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -203,20 +203,24 @@ graph TD
 | **[ml-best-practices](user-skills/ml-best-practices/SKILL.md)** | CRITICAL RULE: You MUST use this skill whenever the task involves any machine learning tasks or data analysis. Use this skill if the... |
 | **[notebook-guidance](user-skills/notebook-guidance/SKILL.md)** | This skill guides the use of Jupyter notebooks for data analysis, exploration, and visualization, particularly with BigQuery. It out... |
 
-### 7. Universal Agent Operations, Memory & Meta-Skills (13 skills)
+### 7. Universal Agent Operations, Memory & Meta-Skills (17 skills)
 
 | Skill Identifier | Capability & Specification Summary |
 | :--- | :--- |
 | **[agent-rules](user-skills/agent-rules/)** | AGENTS.md rule enforcement and system boundaries specification. |
 | **[agents-context-manager](user-skills/agents-context-manager/SKILL.md)** | Manages AGENTS.md documentation lifecycle, rule enforcement, and skill creation/sync workflow across projects. Use when managing rep... |
+| **[agentskills-spec](user-skills/agentskills-spec/SKILL.md)** | The open Agent Skills specification (agentskills.io) adopted by Anthropic Claude, Google Gemini CLI, OpenAI Codex, and Antigravity AGY. |
 | **[agy-gdrive-backup](user-skills/agy-gdrive-backup/SKILL.md)** | Comprehensive workflow and procedures for backing up, restoring, authenticating, and verifying AGY CLI user data with Google Drive. |
 | **[ai-agent-skill-crafting](user-skills/ai-agent-skill-crafting/SKILL.md)** | Core AI agent meta-skill for adapting, sourcing, creating, structuring, and refining modular knowledge skills for Antigravity AGY, G... |
 | **[codebase-inspection](user-skills/codebase-inspection/SKILL.md)** | Perform structured inspection, architectural mapping, and status analysis of codebases and GitHub repositories. Use when asked to in... |
 | **[environment-cloud-backup-assist](user-skills/environment-cloud-backup-assist/SKILL.md)** | Citation, auto-discovery, repository reference, and seamless cloud backup execution for Android Termux user environment, files, and ... |
+| **[gemini-async-pr-review](user-skills/gemini-async-pr-review/SKILL.md)** | Start an asynchronous Pull Request review, run background preflight checks, or check the status of an async PR review using ephemeral git worktrees and headless Gemini CLI worker agents. |
+| **[gemini-behavioral-evals](user-skills/gemini-behavioral-evals/SKILL.md)** | Guidance for creating, running, fixing, and promoting behavioral evaluations (evals) for AI agents. Use when verifying agent decision logic, tool selection, or prompt steering. |
 | **[gemini-spark-instructions](user-skills/gemini-spark-instructions/SKILL.md)** | Core personalized instructions and operational guidelines for Gemini Spark when assisting Rahman Shuvo, incorporating AI Agent Skill... |
 | **[git-management-fleet](user-skills/git-management-fleet/SKILL.md)** | Standard Operating Procedure (SOP) for operating the Cloud Git Repository Fleet Management tool (wc-cloud-repo-watch) and Git Branch... |
 | **[github](user-skills/github/)** | GitHub repository operations and codebase inspection protocols. |
 | **[hermes](user-skills/hermes/)** | Suite of 73 Hermes agent productivity, multi-agent comms, and workflows. |
+| **[mcp-builder](user-skills/mcp-builder/SKILL.md)** | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools (Python FastMCP & TypeScript MCP SDK). |
 | **[targeted-search](user-skills/targeted-search/SKILL.md)** | Cheatsheet and procedure for performing fast, offline, and targeted file searches in Android Termux environments without unbounded d... |
 | **[termux-environment](user-skills/termux-environment/SKILL.md)** | Operating system rules, path mapping, capabilities, package management, and Termux API integration for Android Termux environment. U... |
 | **[workspace-context-helper](user-skills/workspace-context-helper/SKILL.md)** | Provides workspace context, directory structure metadata, and advanced tools for analysis, management, and sanitization. Use for wor... |
