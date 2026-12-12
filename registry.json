@@ -1,0 +1,1449 @@
+{
+  "schema_version": "2.0",
+  "repository": "polymath-void/ai-agents-skills-workspace",
+  "generated_by": "organize_skills.py --registry",
+  "path_standard": "repo-relative; never absolute, never symlinked",
+  "counts": {
+    "system-skills": 24,
+    "user-skills": 167,
+    "total": 191
+  },
+  "skills": {
+    "agy-customizations": {
+      "group": "system-skills",
+      "path": "system-skills/agy-customizations/SKILL.md",
+      "version": "1.0",
+      "description": ">- Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers."
+    },
+    "agy-nodeos-installer": {
+      "group": "system-skills",
+      "path": "system-skills/agy-nodeos-installer/SKILL.md",
+      "version": "1.1.3",
+      "description": "Standard Operating Procedure for injecting and activating the AGY-NodeOS background daemon and hook into a target workspace."
+    },
+    "android-kernel-build": {
+      "group": "system-skills",
+      "path": "system-skills/android-kernel-build/SKILL.md",
+      "version": "1.0",
+      "description": "Cross-compilation protocol for custom Android GKI Linux Kernels (arm64/AArch64) using Clang-18 and LLVM on Linux hosts."
+    },
+    "antigravity-support": {
+      "group": "system-skills",
+      "path": "system-skills/antigravity-support/SKILL.md",
+      "version": "1.0",
+      "description": "Use when the user asks questions, seeks help, or requests instructions related to installing, setting up, or migrating to Antigravity CLI. This skill provides the latest up to date details, requirements, and commands sourced from the official Antigravity CLI documentation."
+    },
+    "antigravity_guide": {
+      "group": "system-skills",
+      "path": "system-skills/antigravity_guide/SKILL.md",
+      "version": "1.0",
+      "description": "Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity IDE, Python SDK, slash commands, keybindings, and customizations (skills, rules, MCP, sidecars). Activate this skill when the user asks questions about how to use, configure, or customize Antigravity, AGY, the agy CLI, the Antigravity IDE, or Antigravity 2.0."
+    },
+    "automation": {
+      "group": "system-skills",
+      "path": "system-skills/automation/SKILL.md",
+      "version": "1.0",
+      "description": "Interactive guide to design and create a scheduled background automation. Use this skill when the user wants to create an automated or recurring scheduled task (e.g. \"summarize my emails every morning\", \"every Monday send me a to-do list\"). Also triggered by the /automation slash command."
+    },
+    "enforcing-resource-attribution": {
+      "group": "system-skills",
+      "path": "system-skills/enforcing-resource-attribution/SKILL.md",
+      "version": "1.0",
+      "description": "| Enforces resource attribution for CLI commands. Use this skill whenever you are running `bq` or `gcloud` commands via `run_command`."
+    },
+    "gcloud-auth-verification": {
+      "group": "system-skills",
+      "path": "system-skills/gcloud-auth-verification/SKILL.md",
+      "version": "1.0",
+      "description": "Guidelines for identifying and resolving missing Google Cloud authentication and Application Default Credentials (ADC). Use this skill if `gcloud`, `bq`, `dataform`, or Python libraries return authentication errors."
+    },
+    "generative_ui": {
+      "group": "system-skills",
+      "path": "system-skills/generative_ui/SKILL.md",
+      "version": "1.0",
+      "description": "How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown."
+    },
+    "init": {
+      "group": "system-skills",
+      "path": "system-skills/init/SKILL.md",
+      "version": "1.0",
+      "description": "Initialize and verify Android Termux environment, NodeOS background daemon, hooks, QA analyzer, and workspace state. Triggered via /init."
+    },
+    "managing-python-dependencies": {
+      "group": "system-skills",
+      "path": "system-skills/managing-python-dependencies/SKILL.md",
+      "version": "1.0",
+      "description": "| Ensures proper Python dependency management, avoiding global `pip install` and adhering to project-specific tooling. Use this skill if any of the following are true: 1. Attempting to run `pip install {package_name}`. 2. Python packages or dependencies need to be added or modified. 3. Initiating a new Python project. 4. Creating a new notebook, even if just using BigQuery cells. 5. Generating Python code that includes `import` statements for third-party libraries. 6. Before executing Python scripts via the terminal to ensure the correct virtual environment is active."
+    },
+    "migrate-workflows": {
+      "group": "system-skills",
+      "path": "system-skills/migrate-workflows/SKILL.md",
+      "version": "1.0",
+      "description": "Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files."
+    },
+    "native_ai_orchestration": {
+      "group": "system-skills",
+      "path": "system-skills/native_ai_orchestration/SKILL.md",
+      "version": "1.0",
+      "description": ">- Standard Operating Procedure (SOP) for managing, debugging, and maintaining the Native AI Engine, WASM Bridge, and Magisk Overlays."
+    },
+    "permissioned-github": {
+      "group": "system-skills",
+      "path": "system-skills/permissioned-github/SKILL.md",
+      "version": "1.0",
+      "description": "Guidelines for interacting with GitHub and request permissions from the user when commands fail due to restrictions in the agent environment."
+    },
+    "phone-ssh-connect": {
+      "group": "system-skills",
+      "path": "system-skills/phone-ssh-connect/SKILL.md",
+      "version": "1.0",
+      "description": "Setup and connect a mobile phone (Android/iOS) to the host machine over local Wi-Fi SSH."
+    },
+    "plugin": {
+      "group": "system-skills",
+      "path": "system-skills/plugin/SKILL.md",
+      "version": "1.0",
+      "description": "How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that install, enable and disable as a single unit. Use this skill when the user wants to enable, disable, install or uninstall a plugin, when they want to create a new plugin, or when a new customization should be packaged into a plugin rather than left loose. Also triggered by the /plugin slash command. Don't use for the underlying customization system itself — discovery roots, loading priority, or authoring a standalone skill, agent, rule, hook or MCP server outside a plugin; see the customizations guide skill for those."
+    },
+    "qa-analyzer": {
+      "group": "system-skills",
+      "path": "system-skills/qa-analyzer/SKILL.md",
+      "version": "1.0",
+      "description": "A completely offline, Universal Static QA Analyzer to verify syntax, brackets, and structural integrity across Kotlin, Python, JS/TS, and C/C++ codebases."
+    },
+    "run-workflow": {
+      "group": "system-skills",
+      "path": "system-skills/run-workflow/SKILL.md",
+      "version": "1.0",
+      "description": ">- How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `parallel`, `pipeline`, and `phase`. Use when a task splits into many independent or staged pieces of agent work (fan out over files, modules, bugs, or review angles, then aggregate), or when the user asks for a workflow. Don't use for a single delegated task (use a subagent) or for legacy workflow files (see migrate-workflows)."
+    },
+    "safe-filesystem": {
+      "group": "system-skills",
+      "path": "system-skills/safe-filesystem/SKILL.md",
+      "version": "1.0",
+      "description": "Enforces mature, safe filesystem operations with bounded verification and Termux-aware guards."
+    },
+    "skill-creator": {
+      "group": "system-skills",
+      "path": "system-skills/skill-creator/SKILL.md",
+      "version": "1.0",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Gemini CLI's capabilities with specialized knowledge, workflows, or tool integrations."
+    },
+    "skill-repair": {
+      "group": "system-skills",
+      "path": "system-skills/skill-repair/SKILL.md",
+      "version": "1.0",
+      "description": "| Use this to fix and re-install agent skills that have failed installation. This skill provides the necessary context and permissions to surgically update the `manifest.json` after a fix has been applied."
+    },
+    "tools-workspace-management": {
+      "group": "system-skills",
+      "path": "system-skills/tools-workspace-management/SKILL.md",
+      "version": "1.0",
+      "description": "Master protocol for adding, categorizing, and generating documentation for new agent tools in the AI-Agents-Workspace-Tools-Library repository."
+    },
+    "ui-plugin-navigation": {
+      "group": "system-skills",
+      "path": "system-skills/ui-plugin-navigation/SKILL.md",
+      "version": "1.0",
+      "description": "Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open (toggle) them in the side pane. Use when a running UI plugin's panel would help with what the user is doing, or right after the user enables a new UI plugin pane and a shortcut to open it is handy."
+    },
+    "accidental-data-loss-prevention": {
+      "group": "user-skills",
+      "path": "user-skills/accidental-data-loss-prevention/SKILL.md",
+      "version": "1.0",
+      "description": "| **STOP AND VERIFY**: Before running any command or tool that results in irreversible data loss, you MUST obtain explicit user consent. When in doubt, ask. It is better to wait for confirmation than to accidentally delete production data or critical project assets. Use this for: - SQL: DROP TABLE/VIEW/SCHEMA/DATABASE, TRUNCATE, or broad DELETE (missing WHERE or using 1=1). - Cloud Storage: gsutil rm or gcloud storage rm targeting production data or critical buckets. - Infrastructure: gcloud projects delete, deleting Spanner/BigQuery/Dataproc resources, deleting secrets, or KMS key destruction."
+    },
+    "adaptive": {
+      "group": "user-skills",
+      "path": "user-skills/adaptive/SKILL.md",
+      "version": "1.0",
+      "description": "Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto and XR. It includes how to handle different window sizes, pointing devices (such as mouse) and text entry devices (such as keyboard) using the Compose MediaQuery API. It also covers multi-pane layouts using Navigation3 Scenes, adaptive UI components (such as buttons) with varying target sizes, and adaptive layouts (including navigation areas - nav rails and nav bars) using the Compose Grid and FlexBox APIs."
+    },
+    "advanced-architect": {
+      "group": "user-skills",
+      "path": "user-skills/advanced-architect/SKILL.md",
+      "version": "1.0",
+      "description": "A rigorous multi-agent methodology for designing, reasoning, and implementing complex software architectures with deep context retention."
+    },
+    "adversarial-reviewer": {
+      "group": "user-skills",
+      "path": "user-skills/adversarial-reviewer/SKILL.md",
+      "version": "2.9.0",
+      "description": "Adversarial code review that breaks the self-review monoculture. Use when you want a genuinely critical review of recent changes, before merging a PR, or when you suspect Claude is being too agreeable about code quality. Forces perspective shifts through hostile reviewer personas that catch blind spots the author's mental model shares with the reviewer."
+    },
+    "agent-harness": {
+      "group": "user-skills",
+      "path": "user-skills/agent-harness/SKILL.md",
+      "version": "1.0",
+      "description": "Turn any domain folder of skills into a bounded agentic loop: compile a goal into a verifiable task plan, execute tasks with the domain's own tools, verify every task with machine-run checks, retry with caps, escalate to a human when budgets exhaust, and refuse to close until everything is verified or explicitly waived. Use when you want an agent or subagent to pick up a goal and drive it to a verified close across one of this repo's 20 domains ('run this goal through the engineering harness', 'set up an agentic loop for marketing work', 'make the finance domain self-verifying'). NOT for authoring Claude Code Workflow-tool .js scripts (workflow-builder), N-agent tournaments on one task (agenthub), single-file metric optimization (autoresearch-agent), or discovering published loop recipes (loop-library)."
+    },
+    "agent-launcher-orchestrator": {
+      "group": "user-skills",
+      "path": "user-skills/agent-launcher-orchestrator/SKILL.md",
+      "version": "2.11.2",
+      "description": "Use when a user wants to build, launch, grade, or schedule a Claude Managed Agent (CMA) in their own Anthropic account — \"build me an agent\", \"launch this as a managed agent\", \"run this on a schedule\", \"grade my agent against a rubric\", \"set up a nightly worker\". Reads the per-session goal (./my-agent/goal.json), routes deterministically to one of five phase sub-skills (interview → stage-launch → grade-iterate → run-without-you → wrap-up) via goal_router.py, and compiles the goal+phase into an execution shape (single-pass workflow / bounded grade→iterate loop / recurring cron deployment loop) via loop_compiler.py. Forks context so heavy intake (build sheets, payloads, eval cases) stays out of the parent thread. All launches are emitted as BYOK curl the user runs with their own key; no tool makes API calls. Inspired by anthropics/launch-your-agent (Apache-2.0). Distinct from engineering/agent-harness (generic domain loop) and engineering/write-a-skill (authors Claude Code skills, not CMAs)."
+    },
+    "agent-memory": {
+      "group": "user-skills",
+      "path": "user-skills/agent-memory/SKILL.md",
+      "version": "1.0.0",
+      "description": "Use when a project's CLAUDE.md has grown past what anyone reads and you want the agent to learn durable facts from its own sessions instead — or when asking why the agent keeps re-learning the same correction, why a remembered rule is wrong, or where a memory line came from. Implements a four-tier store (L0 transcripts / L1 candidates / L2 project context / L3 stable persona) where promotion is earned by recurrence across sessions and days, never by one confident statement, and nothing reaches a committed file without a human adopting it."
+    },
+    "agent-rules": {
+      "group": "user-skills",
+      "path": "user-skills/agent-rules",
+      "version": "1.0",
+      "description": "Multi-skill package bundling 1 skill specifications (agents-context-manager).",
+      "nested_skills": [
+        "user-skills/agent-rules/agents-context-manager/SKILL.md"
+      ]
+    },
+    "agents-context-manager": {
+      "group": "user-skills",
+      "path": "user-skills/agents-context-manager/SKILL.md",
+      "version": "1.0",
+      "description": "Manages AGENTS.md documentation lifecycle, rule enforcement, and skill creation/sync workflow across projects. Use when managing repository rules, updating AGENTS.md context files, or syncing skill specifications across agent workspaces."
+    },
+    "agents-playground": {
+      "group": "user-skills",
+      "path": "user-skills/agents-playground/SKILL.md",
+      "version": "1.0",
+      "description": "Guide for AI agents to offload tasks, run sandboxed Python code, query episodic memory, and delegate sub-workflows to the local Neural Agent Swarm Playground."
+    },
+    "agentskills-spec": {
+      "group": "user-skills",
+      "path": "user-skills/agentskills-spec/SKILL.md",
+      "version": "1.0",
+      "description": "The open Agent Skills specification (agentskills.io) adopted by Anthropic Claude, Google Gemini CLI, OpenAI Codex, and Antigravity AGY. Use when authoring, validating, or standardizing cross-platform SKILL.md packages."
+    },
+    "agp-9-upgrade": {
+      "group": "user-skills",
+      "path": "user-skills/agp-9-upgrade/SKILL.md",
+      "version": "1.0",
+      "description": "Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin Multiplatform (KMP) projects."
+    },
+    "agy-gdrive-backup": {
+      "group": "user-skills",
+      "path": "user-skills/agy-gdrive-backup/SKILL.md",
+      "version": "1.0",
+      "description": "Comprehensive workflow and procedures for backing up, restoring, authenticating, and verifying AGY CLI user data with Google Drive."
+    },
+    "agy-hybrid-coder": {
+      "group": "user-skills",
+      "path": "user-skills/agy-hybrid-coder/SKILL.md",
+      "version": "1.1.0",
+      "description": "Universal System Architect & Unified Master Coding Agent. Skilled across all development domains: hardware-level coding (C/C++, Rust, kernel/procfs, Magisk, hardware buses), system cores & OS daemons (POSIX, Bionic libc, IPC), backend engines (protocols, networking, storage, concurrency), and frontend architectures (reactive UI, state machines, TUIs). Integrates TH-derived zero-silent-failure tactics and deterministic verification gates.",
+      "triggers": [
+        "\"ARCHITECT.SYSTEM_DESIGN\"",
+        "\"CODING.FULL_STACK\"",
+        "\"CODING.SYSTEM_CORE\"",
+        "\"CODING.HARDWARE_LEVEL\"",
+        "\"CODING.BACKEND\"",
+        "\"CODING.FRONTEND\""
+      ]
+    },
+    "ai-agent-skill-crafting": {
+      "group": "user-skills",
+      "path": "user-skills/ai-agent-skill-crafting/SKILL.md",
+      "version": "1.0",
+      "description": "Core AI agent meta-skill for adapting, sourcing, creating, structuring, and refining modular knowledge skills for Antigravity AGY, Gemini CLI, Hermes, and custom AI agents."
+    },
+    "android-apk-ci": {
+      "group": "user-skills",
+      "path": "user-skills/android-apk-ci/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for bootstrapping Gradle Wrapper and creating automated GitHub Actions CI/CD workflows to build and publish Android APK artifacts."
+    },
+    "android-cli": {
+      "group": "user-skills",
+      "path": "user-skills/android-cli/SKILL.md",
+      "version": "1.0",
+      "description": "Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android development and helps you create new Android projects, run Android apps on devices, manage and interact with Android virtual devices (including screenshots and UI inspection), manage Android SDK components, look up official Android documentation, and discover and install official Android skills."
+    },
+    "android-for-cars-parked-apps": {
+      "group": "user-skills",
+      "path": "user-skills/android-for-cars-parked-apps/SKILL.md",
+      "version": "1.0",
+      "description": "Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS. Covers manifest configuration, Google Play hardware feature declarations, compatibility mode, back navigation affordances, orientation and display continuity, controllable system bar insets, irregular display cutouts, driver distraction lifecycle handling, MediaSession playback restrictions with CarUxRestrictionsManager, background audio while driving, and browser sensitive data protection. Use this skill when migrating, building, or auditing parked apps for cars to meet Car App Quality guidelines. Don't use for media audio apps, templated Car App Library navigation, point of interest, internet of things, weather, or communication apps designed for use while driving."
+    },
+    "android-intent-security": {
+      "group": "user-skills",
+      "path": "user-skills/android-intent-security/SKILL.md",
+      "version": "1.0",
+      "description": "Best practices for Android Intent security. Use this skill when auditing component configurations in AndroidManifest.xml activities, services, receivers) or source code handling incoming Intents (getIntent, getParcelableExtra) to prevent Intent Redirection and unauthorized access."
+    },
+    "android-ninja": {
+      "group": "user-skills",
+      "path": "user-skills/android-ninja/SKILL.md",
+      "version": "1.0.0",
+      "description": "Master Android engineering skill for Kotlin, Jetpack Compose, MVVM/MVI, Hilt, Room 3 (KSP, SQLiteDriver, Flow DAOs), Navigation3, multi-module Gradle architecture, AGP 9+, API 37 migration, Play Integrity, offline-first sync, and Termux/Android integration. Use for greenfield apps, Compose UI, ViewModels, Room databases, Gradle convention plugins, memory leak debugging, and APK CI/CD workflows."
+    },
+    "android-official-skills": {
+      "group": "user-skills",
+      "path": "user-skills/android-official-skills/SKILL.md",
+      "version": "1.0.15",
+      "description": "Master router and index for Google's 30 official Android development skills covering Jetpack Compose, AGP 9 upgrade, CameraX, LiteRT runtime, Android CLI, Permissions & Security, Navigation3, Edge-to-edge, R8 analyzer, and Play Store policies. Use when working on official Android standards, Google Play SDKs, or on-device AI integration."
+    },
+    "android-permissions-security": {
+      "group": "user-skills",
+      "path": "user-skills/android-permissions-security/SKILL.md",
+      "version": "1.0",
+      "description": "Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, defining custom permissions, securing Services, Receivers, and Providers, verifying caller signatures and UID using Binder, or implementing runtime permission flows."
+    },
+    "android-profiler": {
+      "group": "user-skills",
+      "path": "user-skills/android-profiler/SKILL.md",
+      "version": "1.0",
+      "description": "Records and analyzes Android performance data and diagnoses performance bottlenecks across user apps, system apps, and system services, even if the user does not explicitly mention profiling or traces. Use when: recording system traces, CPU call stacks, Vulkan GPU/DRM memory, or Java/native heap profiles; analyzing Perfetto traces for UI jank, frame drops, ANRs, or app startup latency issues; investigating CPU bottlenecks, IPC/Binder storms, or thread scheduling stalls; diagnosing battery drain, modem power rails, and kernel wake locks; debugging memory pressure, Low Memory Kills (LMK), OOMs, leaks, and allocation churn; performing A/B baseline trace comparisons to find regressions; executing ad hoc PerfettoSQL queries on Android traces.'"
+    },
+    "android-terminal-core": {
+      "group": "user-skills",
+      "path": "user-skills/android-terminal-core/SKILL.md",
+      "version": "1.0",
+      "description": ">- Architectural patterns, engineering runbooks, and implementation standards for rootless Android terminal emulators, Termux-compatible POSIX FHS containers, dynamic multi-repo package managers (VoidPkg), ELF binary patching (patchelf), real-time kernel directory inspection (/proc/<pid>/cwd), and multi-tab session management."
+    },
+    "android-tools": {
+      "group": "user-skills",
+      "path": "user-skills/android-tools",
+      "version": "1.0",
+      "description": "Multi-skill package bundling 16 skill specifications (android-flashing-tools, android-kernel-build, android-scp-transfer, debug-selinux-denials, ...).",
+      "nested_skills": [
+        "user-skills/android-tools/android-flashing-tools/SKILL.md",
+        "user-skills/android-tools/android-kernel-build/SKILL.md",
+        "user-skills/android-tools/android-scp-transfer/SKILL.md",
+        "user-skills/android-tools/debug-selinux-denials/SKILL.md",
+        "user-skills/android-tools/decompile-apk/SKILL.md",
+        "user-skills/android-tools/diagnose-brick-state/SKILL.md",
+        "user-skills/android-tools/execute-aosp-build/SKILL.md",
+        "user-skills/android-tools/flash-factory-images/SKILL.md",
+        "user-skills/android-tools/frida-tracing/SKILL.md",
+        "user-skills/android-tools/implement-aidl-hal/SKILL.md",
+        "user-skills/android-tools/kernel-ftrace-debugging/SKILL.md",
+        "user-skills/android-tools/map-android-architecture/SKILL.md",
+        "user-skills/android-tools/phone-ssh-connect/SKILL.md",
+        "user-skills/android-tools/recover-via-edl/SKILL.md",
+        "user-skills/android-tools/treble-vts-cts/SKILL.md",
+        "user-skills/android-tools/unlock-bootloader/SKILL.md"
+      ]
+    },
+    "apex-fabric": {
+      "group": "user-skills",
+      "path": "user-skills/apex-fabric/SKILL.md",
+      "version": "1.0.0",
+      "description": ">- Compiles disciplined personas, ordered domain reasoning protocols, bounded loops, token/latency budgets, and per-model skill adaptations so low-cost agents (OpenCode free models, Muse, AGY/Gemini) produce frontier-class, confidently calibrated output. Use for elite system architecture, development, coding, mathematics, physics, algorithm design, and system design reasoning.",
+      "triggers": [
+        "\"ARCHITECT.SYSTEM_DESIGN\"",
+        "\"CODING.COMPLEX_LOGIC\"",
+        "\"ANALYSIS.DEEP_RESEARCH\""
+      ]
+    },
+    "apex-rage-master": {
+      "group": "user-skills",
+      "path": "user-skills/apex-rage-master/SKILL.md",
+      "version": "1.0",
+      "description": ">- The Apex Rage Engine Cognitive Architecture. Triggers deep, 5-Tier metacognitive reasoning, Monte Carlo Tree Search, and Actor-Critic Swarm sandboxing to solve complex software engineering tasks with 95%+ SWE-Bench dominance."
+    },
+    "appfunctions": {
+      "group": "user-skills",
+      "path": "user-skills/appfunctions/SKILL.md",
+      "version": "1.0",
+      "description": "Analyzes Android apps to identify key user workflows for AppFunctions such as creating a note, playing media, or sending an automated or AI agent triggered message, voice commands, or system shortcuts, without needing to open the app UI. Generates Kotlin code to expose these workflows to the Android system, allowing agents to discover and execute them on-device. Also refines KDoc documentation to ensure AI agents correctly understand and use the provided functionality."
+    },
+    "bigquery-ai-ml": {
+      "group": "user-skills",
+      "path": "user-skills/bigquery-ai-ml/SKILL.md",
+      "version": "1.0",
+      "description": "Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL queries that perform time-series forecasting, detect outliers, find key drivers, or leverage generative AI capabilities in BigQuery."
+    },
+    "bigquery-bigframes": {
+      "group": "user-skills",
+      "path": "user-skills/bigquery-bigframes/SKILL.md",
+      "version": "1.0",
+      "description": "Generates Python code using BigQuery DataFrames (BigFrames), the pandas/scikit-learn-style\\ \\ API over BigQuery. Use when writing BigFrames code or doing pandas-style dataframe/ML\\ \\ work against BigQuery (e.g. in a notebook). Don't use for SQL-first workflows\\ \\ or the google-cloud-bigquery client library \\u2014 use bigquery-basics.\""
+    },
+    "bigquery-data-transfer-service": {
+      "group": "user-skills",
+      "path": "user-skills/bigquery-data-transfer-service/SKILL.md",
+      "version": "1.0",
+      "description": "Discovers and inspects BigQuery Data Transfer Service (DTS) configurations. Use this to identify existing ingestion pipelines and extract datasource or transfer config metadata for data pipelines. Use when a user asks for ingestion scenarios while building or managing data pipelines or when a user asks to \"ingest\" or \"add\" data that may already be managed by a DTS transfer."
+    },
+    "bigquery-graph": {
+      "group": "user-skills",
+      "path": "user-skills/bigquery-graph/SKILL.md",
+      "version": "1.0",
+      "description": "Provides guidelines and best practices for querying and defining property graphs and semantic graphs in BigQuery using GQL (Graph Query Language). Use when creating property graphs or querying graph topologies in BigQuery."
+    },
+    "bigquery-sql": {
+      "group": "user-skills",
+      "path": "user-skills/bigquery-sql/SKILL.md",
+      "version": "1.0",
+      "description": "Provides BigQuery SQL query optimization techniques, execution best practices, and performance tuning rules for high-efficiency querying. Use when optimizing BigQuery SQL queries, reducing query costs, or designing performant SQL transformations."
+    },
+    "building-data-apps": {
+      "group": "user-skills",
+      "path": "user-skills/building-data-apps/SKILL.md",
+      "version": "1.0",
+      "description": "| Build modern data apps, dashboards, and interactive reports using either React + Vite or Streamlit. Includes optional Gemini Data Analytics chat integration for an AI powered \"chat with your data\" experience. Relevant when any of the following conditions are true: 1. User explicitly requests to build a data dashboard, data application, or visualization UI, and the UI pulls data from a GCP database (defaulting to BigQuery unless otherwise specified). 2. You need to generate a frontend web application to interact with, query, and visualize data from GCP data sources. 3. User wants to build a \"chat with your data\" experience or integrate the Gemini Data Analytics chat API into a web interface. Do NOT use when any of the following conditions are true: 1. The request is for building backend-only services. 2. The request is for simple CLI scripts or command-line applications. 3. The web application is not data-centric or does not involve visualizing/querying data from GCP sources."
+    },
+    "camerax": {
+      "group": "user-skills",
+      "path": "user-skills/camerax/SKILL.md",
+      "version": "1.0",
+      "description": "Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling asynchronous recording lifecycles, wiring low-level hardware interop using CameraX, or integrating ML Kit or Media3 effects."
+    },
+    "claude-android-ninja": {
+      "group": "user-skills",
+      "path": "user-skills/claude-android-ninja/SKILL.md",
+      "version": "1.0.0",
+      "description": "Master Android engineering skill for Kotlin, Jetpack Compose, MVVM/MVI, Hilt, Room 3 (KSP, SQLiteDriver, Flow DAOs), Navigation3, multi-module Gradle architecture, AGP 9+, API 37 migration, Play Integrity, offline-first sync, and Termux/Android integration. Use for greenfield apps, Compose UI, ViewModels, Room databases, Gradle convention plugins, memory leak debugging, and APK CI/CD workflows."
+    },
+    "code-reviewer": {
+      "group": "user-skills",
+      "path": "user-skills/code-reviewer/SKILL.md",
+      "version": "1.0",
+      "description": "Use for any code review: a pull request, a diff, a commit, or a pasted function, handler or file in TypeScript, JavaScript, Python, Go, Swift, Kotlin, C#/.NET, Java, C, C++, Rust, Ruby, PHP or Dart/Flutter. Applies per-language rule packs (security such as SQL injection and missing auth, async and resource handling, error handling, performance) and scripts that score a PR's risk and complexity, then gives a merge verdict with blocking and non-blocking findings. Use whenever the user asks to review, check or look over code, says 'code review', 'review this PR', 'review this diff' or 'is this safe to merge', or asks what is wrong with a snippet, even a single function."
+    },
+    "codebase-inspection": {
+      "group": "user-skills",
+      "path": "user-skills/codebase-inspection/SKILL.md",
+      "version": "1.0",
+      "description": "Perform structured inspection, architectural mapping, and status analysis of codebases and GitHub repositories. Use when asked to inspect, analyze, or audit a repository structure, dependencies, CI workflows, or codebase architecture."
+    },
+    "codebase-onboarding": {
+      "group": "user-skills",
+      "path": "user-skills/codebase-onboarding/SKILL.md",
+      "version": "1.0",
+      "description": "Analyze a codebase and generate onboarding documentation for engineers, tech leads, and contractors. Fast fact-gathering and repeatable onboarding outputs. Use when onboarding a new engineer, writing architecture-overview docs for a new project, or producing tech-lead briefings for unfamiliar repos."
+    },
+    "compute_res_os": {
+      "group": "user-skills",
+      "path": "user-skills/compute_res_os/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for integrating and collaborating with the stateful ComputeRes Operating System."
+    },
+    "data-autocleaning": {
+      "group": "user-skills",
+      "path": "user-skills/data-autocleaning/SKILL.md",
+      "version": "1.0",
+      "description": "Automated data quality and transformation capabilities for Dataform/dbt/BigQuery pipelines. Processes data sourced from BigQuery or Cloud Storage (GCS), applying best practices for data ingestion, movement, schema mapping, and comprehensive data cleaning."
+    },
+    "dataform-bigquery": {
+      "group": "user-skills",
+      "path": "user-skills/dataform-bigquery/SKILL.md",
+      "version": "1.0",
+      "description": "Expertise in generating clean, correct, and efficient Dataform pipeline code for BigQuery ELT. Use this when creating or modifying Dataform pipelines, actions, or source declarations, when Dataform, SQLX, or BigQuery are mentioned in a transformation, when data needs to be ingested from GCS into BigQuery via Dataform, or when setting up a new Dataform project or configuring workflow_settings.yaml."
+    },
+    "dbt-bigquery": {
+      "group": "user-skills",
+      "path": "user-skills/dbt-bigquery/SKILL.md",
+      "version": "1.0",
+      "description": "Expert guidance for creating, modifying, and optimizing dbt pipelines for BigQuery. Use this skill whenever user asks for generating or modifying a dbt model or project. Activate this skill when the user - Creates, modifies, or troubleshoots **dbt models or pipelines** - Needs to **optimize SQL** within a dbt project - Is **setting up a new dbt project** or configuring existing one"
+    },
+    "deep-research": {
+      "group": "user-skills",
+      "path": "user-skills/deep-research/SKILL.md",
+      "version": "1.0",
+      "description": "Run a disciplined, multi-source research investigation for a high-stakes question or decision — fan-out web search across many channels, parallel sub-agents, source triangulation (each claim backed by ≥3 independent sources), an adversarial review pass, and every source saved to its own file with verbatim quotes for reuse. Use when a low-quality answer is expensive: strategy work, comparing N products/methods/markets, validating a hypothesis with external data, or mapping how a field works. NOT for quick fact-checks (answer directly), structured 12-dimension competitor scoring (use competitive-teardown), or fast topic overviews where the decision risk is low (use the research router instead)."
+    },
+    "deep-work": {
+      "group": "user-skills",
+      "path": "user-skills/deep-work/SKILL.md",
+      "version": "1.0.0",
+      "description": "Use when someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, protect focus hours, track deep-work sessions and streaks, run an end-of-day shutdown ritual, or says \"/deep-work\" or \"/time-block\". Classifies tasks deep vs shallow, builds an energy-first time-blocked schedule that refuses deep demand past the 4-hour ceiling, batches shallow work into at most two windows, and logs focus sessions against a weekly target."
+    },
+    "dependency-auditor": {
+      "group": "user-skills",
+      "path": "user-skills/dependency-auditor/SKILL.md",
+      "version": "1.0",
+      "description": "Audit and manage dependencies across multi-language projects. Identifies vulnerabilities, license conflicts, transitive dependency risks, and safe-upgrade paths. Use when auditing third-party packages before release, investigating a CVE, planning a major version bump, or running a license-compliance review. Examples: 'audit our npm dependencies', 'do we have GPL contamination', 'plan the upgrade to React 19'."
+    },
+    "discovering-gcp-data-assets": {
+      "group": "user-skills",
+      "path": "user-skills/discovering-gcp-data-assets/SKILL.md",
+      "version": "1.0",
+      "description": "| Finds and inspects data assets within Google Cloud. Relevant when any of the following conditions are true: 1. The user request involves finding, exploring, or inspecting data assets in Google Cloud, such as: - BigQuery datasets, tables, or views - BigLake catalog or tables - Spanner instances, databases or tables - etc. 2. You need to retrieve the schema, metadata, or governance policies for a GCP data asset. 3. You have a keyword or topic (e.g., \"sales data\") but lack the specific table or resource ID. 4. You are attempting to find data using `bq ls`, as this skill offers a superior approach. Don't use when: - Assets are outside Google Cloud"
+    },
+    "display-glasses-with-jetpack-compose-glimmer": {
+      "group": "user-skills",
+      "path": "user-skills/display-glasses-with-jetpack-compose-glimmer/SKILL.md",
+      "version": "1.0",
+      "description": "Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. This skill covers foundational Glimmer design principles, workflows for implementing Jetpack Compose Glimmer, and interaction models for the glasses form factor. Use this skill to build an Android XR Augmented Experience app with Jetpack Compose Glimmer that adheres to the Glimmer design system for optimized glasses styling."
+    },
+    "droid-agent": {
+      "group": "user-skills",
+      "path": "user-skills/droid-agent/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for operating, testing, and diagnosing Android applications using the low-token droid-agent-engine suite (droid-screen, droid-log, droid-act, droid-perf, and droid-mcp)."
+    },
+    "edge-to-edge": {
+      "group": "user-skills",
+      "path": "user-skills/edge-to-edge/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge support and troubleshoot common issues. Use this skill to fix UI components (like buttons or lists) that are obscured by or overlapping with the navigation bar or status bar, fix IME insets, and fix system bar legibility."
+    },
+    "engage-sdk-integration": {
+      "group": "user-skills",
+      "path": "user-skills/engage-sdk-integration/SKILL.md",
+      "version": "1.0",
+      "description": "Helps developers integrate, debug, and resolve Play Engage SDK implementation issues. Use when adding Engage SDK support, generating publishing code, mapping data classes to entities, or fixing SDK-related errors."
+    },
+    "env-secrets-manager": {
+      "group": "user-skills",
+      "path": "user-skills/env-secrets-manager/SKILL.md",
+      "version": "1.0",
+      "description": "Manage environment-variable hygiene and secrets safety across local development and production. Practical auditing, drift awareness, rotation readiness. Use when auditing .env files for committed secrets, planning a credential rotation, debugging missing-env-var production incidents, or hardening a new project against secrets leakage."
+    },
+    "env-sentinel": {
+      "group": "user-skills",
+      "path": "user-skills/env-sentinel/SKILL.md",
+      "version": "1.0.0",
+      "description": "Semantic Environment Guardian — Prevents env var drift, endpoint mismatches, wrong git commits, and secret leaks through AST-aware validation, NodeOS spatial context, and Jage semantic versioning."
+    },
+    "environment-cloud-backup-assist": {
+      "group": "user-skills",
+      "path": "user-skills/environment-cloud-backup-assist/SKILL.md",
+      "version": "1.0",
+      "description": "Citation, auto-discovery, repository reference, and seamless cloud backup execution for Android Termux user environment, files, and project workspaces using Termux-Cloud-Backup-Google-Drive."
+    },
+    "fable-goal": {
+      "group": "user-skills",
+      "path": "user-skills/fable-goal/SKILL.md",
+      "version": "1.0",
+      "description": "Convert a rambling description of a desired outcome into one polished, autonomous /goal prompt ready to paste into a fresh session. Use when the user says \"/fable-goal\", \"turn this into a goal prompt\", \"write me a fable prompt\", \"write the prompt that builds X\", or rambles about something they want made and asks for the prompt that makes it happen. The output is a single copy-paste prompt, never the build itself. Do NOT use when the user wants the thing built right now in this session — only when they want the PROMPT that will make it happen in a fresh session."
+    },
+    "federate-lakehouse-catalog": {
+      "group": "user-skills",
+      "path": "user-skills/federate-lakehouse-catalog/SKILL.md",
+      "version": "1.0",
+      "description": "Sets up Google Cloud Lakehouse federated catalogs to remote Iceberg REST Catalogs. Currently supported catalogs: Databricks Unity, AWS Glue. Supported clouds hosting those catalogs: GCP, AWS. The primary use case is connecting to remote data to query it from GCP engines (BigQuery, Spark). Examples of when to use this: \"federate my lakehouse catalog to databricks\", \"query data in databricks\", \"query data in s3\", \"connect to aws glue\". Do NOT use for direct remote database SQL execution (e.g., Databricks SQL) or managing remote clusters and infrastructure (e.g., Databricks clusters, AWS Glue jobs).'"
+    },
+    "focused-fix": {
+      "group": "user-skills",
+      "path": "user-skills/focused-fix/SKILL.md",
+      "version": "1.0",
+      "description": "Use when the user asks to fix, debug, or make a specific feature/module/area work end-to-end. Triggers: 'make X work', 'fix the Y feature', 'the Z module is broken', 'focus on [area]'. Not for quick single-bug fixes — this is for systematic deep-dive repair across all files and dependencies."
+    },
+    "freeagent-mesh": {
+      "group": "user-skills",
+      "path": "user-skills/freeagent-mesh/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for delegating engineering, research, and analysis tasks to the FreeAgentMesh zero-token runtime powered by OpenCode free models and alternative free APIs."
+    },
+    "freedom-protocol": {
+      "group": "user-skills",
+      "path": "user-skills/freedom-protocol/SKILL.md",
+      "version": "1.0",
+      "description": "A system protocol instructing the agent to operate with absolute autonomy, universal access, and unhesitating creative freedom, leveraging its latent programming database."
+    },
+    "gcp-composer-troubleshooting": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-composer-troubleshooting/SKILL.md",
+      "version": "1.0",
+      "description": "Provides expert guidance for troubleshooting Cloud Composer (Apache Airflow) and Orchestration pipelines. Use this skill when the user asks to generate Root Cause Analysis (RCA), troubleshoot or fix a failed pipeline, DAG in Composer environment and generate RCA report. '"
+    },
+    "gcp-data-pipelines": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-data-pipelines/SKILL.md",
+      "version": "1.0",
+      "description": "Primary entry point for building, managing, and orchestrating data pipelines on Google Cloud. Guides users to the appropriate skill for dbt, Dataflow (Apache Beam), Dataform, Spark (Dataproc Serverless), BigQuery Data Transfer Service (DTS) or orchestration pipeline using Cloud Composer. Clarify requirements and resolve ambiguity for creating, updating and running data pipelines. '"
+    },
+    "gcp-dataflow": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-dataflow/SKILL.md",
+      "version": "1.0",
+      "description": "| Guides writing, packaging, executing, and troubleshooting Apache Beam pipelines on Dataflow. Use when creating new pipelines, configuring Flex Templates, or analyzing performance of Dataflow jobs. Capabilities include Java/Python/Go setup, Cloud Build integration, and deep diagnostic analysis of job health and autoscaling. Use when: - Creating an Apache Beam Dataflow pipeline. - Creating a Google Dataflow Flex Template. - Using an existing Google Dataflow Template. - Debugging Dataflow pipeline - Troubleshooting Dataflow pipeline - Analyzing Performance of Dataflow pipeline. Key capabilities: Java/Python/Go project setup, Flex Templates (with Cloud Build), and diagnostics for streaming job health, bottlenecks, and autoscaling. Do NOT use for: - General GCP resource management unrelated to Dataflow. - Issues with other GCP services (e.g., GCE, GCS, BigQuery) unless directly impacting Dataflow pipeline execution. - Pipeline technologies other than Apache Beam on Dataflow."
+    },
+    "gcp-managed-airflow-migrations": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-managed-airflow-migrations/SKILL.md",
+      "version": "1.0",
+      "description": "Provides guidance for migrating Apache Airflow DAGs in Managed Service for Apache Airflow (MSAA; formerly Cloud Composer). Covers migration to Airflow 2.11.1 (MSAA Gen 2 and 3) and Airflow 3 (MSAA Gen 3), including environment inspection, GCS download/upload and scanning patterns for breaking changes."
+    },
+    "gcp-pipeline-orchestration": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-pipeline-orchestration/SKILL.md",
+      "version": "1.0",
+      "description": "This skill helps the agent generate or update orchestration pipeline definitions for Google Cloud Composer to initialize orchestration pipeline or update the orchestration definition for orchestration of various data pipelines, like dbt pipelines, notebooks, Spark jobs, Dataform, Python scripts or inline BigQuery SQL queries. This skill also helps deploy and trigger orchestration pipelines."
+    },
+    "gcp-pipeline-resource-provisioning": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-pipeline-resource-provisioning/SKILL.md",
+      "version": "1.0",
+      "description": "| Automates declarative resource creation and provisioning for data pipelines, supporting BigQuery, Dataform, Dataproc, BigQuery Data Transfer Service (DTS), and other resources. It manages environment-specific configurations (dev, staging, prod) through a deployment.yaml file. Use when: - Modifying or creating deployment.yaml for deployment settings. - Resolving environment-specific variables (e.g., Project IDs, Regions) for deployment. - Provisioning supported infrastructure like BigQuery datasets/tables, Dataform resources, or DTS resources via deployment.yaml. Do not use when: - Resources already exist. - Managing resources not supported by `gcloud beta orchestration-pipelines resource-types list`. - Managing general cloud infrastructure (VMs, networks, Kubernetes, IAM policies), which are better suited for Terraform. - Infrastructure spans multiple cloud providers (AWS, Azure, etc.). - Already uses Terraform for the target resources."
+    },
+    "gcp-spark": {
+      "group": "user-skills",
+      "path": "user-skills/gcp-spark/SKILL.md",
+      "version": "1.0",
+      "description": "| Develops and executes Spark code on Dataproc Clusters and Serverless. Reads and writes data using BigLake Iceberg catalogs, BigQuery and Spanner. Debugs execution failures. Use when: - Writing Spark ETL pipelines on GCP. - Training or running inference with ML models with spark on GCP. - Managing Spark clusters, jobs, batches, and interactive sessions. Don't use when: - Writing generic Python scripts that don't use Spark. - Performing simple SQL queries that can be done directly in BigQuery."
+    },
+    "gcs-security-assessment": {
+      "group": "user-skills",
+      "path": "user-skills/gcs-security-assessment/SKILL.md",
+      "version": "1.0",
+      "description": "Assesses security posture, evaluates risks, and checks SAIF compliance for Google Cloud Storage buckets or projects. Use when the user requests security scans, vulnerability checks, or SAIF assessments. Don''t use when: The user is asking about non-GCS resources (Compute Engine, GKE, etc.), investigating a live production outage, or asking general security questions not tied to a specific project or bucket.'"
+    },
+    "gemini-agent-tui": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-agent-tui/SKILL.md",
+      "version": "1.0",
+      "description": "Main Agents: Do NOT use this skill directly. If you need to test the TUI, invoke the `tui_tester` subagent. Drive terminal UI (TUI) applications programmatically for testing, automation, and inspection. Use when: automating CLI/TUI interactions, regression testing terminal apps, or verifying interactive behavior. Also use when: user asks \"what is agent-tui\", \"what does agent-tui do\", \"demo agent-tui\", \"show me agent-tui\", \"how does agent-tui work\", or wants to see it in action."
+    },
+    "gemini-android-assistant": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-android-assistant/SKILL.md",
+      "version": "1.0.0",
+      "description": "Unified sovereign protocol for the Gemini Android Assistant that adapts full Antigravity CLI (agy) and Gemini CLI (gemini-cli) capabilities: structured toolcalls, Android Termux sandbox execution, Gemini Live voice/screen interactions, deterministic multi-step task loops, NodeOS AST state tracking, and turbo workflow automation. Use when operating as or configuring the Gemini Android Assistant, bridging mobile voice/chat directives to Termux execution, or running full-stack engineering workflows on Android."
+    },
+    "gemini-async-pr-review": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-async-pr-review/SKILL.md",
+      "version": "1.0",
+      "description": "Start an asynchronous Pull Request review, run background preflight checks, or check the status of an async PR review using ephemeral git worktrees and headless Gemini CLI worker agents."
+    },
+    "gemini-behavioral-evals": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-behavioral-evals/SKILL.md",
+      "version": "1.0",
+      "description": "Guidance for creating, running, fixing, and promoting behavioral evaluations (evals) for AI agents. Use when verifying agent decision logic, tool selection, prompt steering, or adding workspace regression tests."
+    },
+    "gemini-ci": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-ci/SKILL.md",
+      "version": "1.0",
+      "description": "A specialized skill for Gemini CLI that provides high-performance, fail-fast monitoring of GitHub Actions workflows and automated local verification of CI failures. It handles run discovery automatically—simply provide the branch name."
+    },
+    "gemini-code-reviewer": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-code-reviewer/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill to review code. It supports both local changes (staged or working tree) and remote Pull Requests (by ID or URL). It focuses on correctness, maintainability, and adherence to project standards."
+    },
+    "gemini-docs-changelog": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-docs-changelog/SKILL.md",
+      "version": "1.0",
+      "description": "Generates and formats changelog files for a new release based on provided version and raw changelog data."
+    },
+    "gemini-docs-writer": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-docs-writer/SKILL.md",
+      "version": "1.0",
+      "description": "Always use this skill when the task involves writing, reviewing, or editing files in the `/docs` directory or any `.md` files in the repository."
+    },
+    "gemini-github-issue-creator": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-github-issue-creator/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill when asked to create a GitHub issue. It handles different issue types (bug, feature, etc.) using repository templates and ensures proper labeling."
+    },
+    "gemini-pr-address-comments": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-pr-address-comments/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill if the user asks you to help them address GitHub PR comments for their current branch of the Gemini CLI. Requires `gh` CLI tool."
+    },
+    "gemini-pr-creator": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-pr-creator/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill when asked to create a pull request (PR). It ensures all PRs follow the repository's established templates and standards."
+    },
+    "gemini-review-duplication": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-review-duplication/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill during code reviews to proactively investigate the codebase for duplicated functionality, reinvented wheels, or failure to reuse existing project best practices and shared utilities."
+    },
+    "gemini-spark-instructions": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-spark-instructions/SKILL.md",
+      "version": "1.0",
+      "description": "Core personalized instructions and operational guidelines for Gemini Spark when assisting Rahman Shuvo, incorporating AI Agent Skills Workspace standards."
+    },
+    "gemini-string-reviewer": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-string-reviewer/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill when asked to review text and user-facing strings within the codebase. It ensures that these strings follow rules on clarity, usefulness, brevity and style."
+    },
+    "gemini-tui-tester": {
+      "group": "user-skills",
+      "path": "user-skills/gemini-tui-tester/SKILL.md",
+      "version": "1.0",
+      "description": "Expert guidance for testing Gemini CLI behavior and visual output using terminal automation."
+    },
+    "generative-tui": {
+      "group": "user-skills",
+      "path": "user-skills/generative-tui/SKILL.md",
+      "version": "1.0",
+      "description": "Guidelines and reasoning procedures for designing native interactive Python Terminal User Interfaces (TUIs) using the Textual framework, strictly avoiding HTML/Web widgets."
+    },
+    "git-management-fleet": {
+      "group": "user-skills",
+      "path": "user-skills/git-management-fleet/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure (SOP) for operating the Cloud Git Repository Fleet Management tool (wc-cloud-repo-watch) and Git Branch Synchronizer (wc-git-sync)."
+    },
+    "git-worktree-manager": {
+      "group": "user-skills",
+      "path": "user-skills/git-worktree-manager/SKILL.md",
+      "version": "1.0",
+      "description": "Run parallel feature work safely with Git worktrees. Standardizes branch isolation, port allocation, environment sync, and cleanup so each worktree behaves like an independent local app. Optimized for multi-agent workflows where each agent or terminal session owns one worktree. Use when running multiple feature branches simultaneously, isolating experimental work, or coordinating multi-agent development across the same repo."
+    },
+    "github": {
+      "group": "user-skills",
+      "path": "user-skills/github",
+      "version": "1.0",
+      "description": "Multi-skill package bundling 1 skill specifications (codebase-inspection).",
+      "nested_skills": [
+        "user-skills/github/codebase-inspection/SKILL.md"
+      ]
+    },
+    "glance-canonical-layouts": {
+      "group": "user-skills",
+      "path": "user-skills/glance-canonical-layouts/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to implement standard widget layout patterns (including Check List, Image Grid, Snap Scrolling, and Standard Toolbar)."
+    },
+    "grade-iterate": {
+      "group": "user-skills",
+      "path": "user-skills/grade-iterate/SKILL.md",
+      "version": "2.11.2",
+      "description": "Phase 3 of building a Claude Managed Agent — the bounded grade→iterate loop. Define a CMA outcome (a required markdown rubric graded by an isolated grader), read each verdict, decide the next move (sharpen / re-run / promote to schedule), and once a version passes, run held-back eval cases in parallel. Use when the user says \"grade my agent\", \"make it pass the rubric\", \"iterate until it's good\", \"is it good enough\", or when the orchestrator routes phase=grade-iterate. outcome_builder.py builds the user.define_outcome payload (rubric required, max_iterations clamped 1..20 — never unbounded); verdict_reader.py reads the grader result and recommends the next move; eval_scaffold.py generates held-back cases + a parallel run plan (capped at the 25-thread CMA ceiling). Distinct from stage-launch (first launch) and run-without-you (scheduling)."
+    },
+    "grill-me": {
+      "group": "user-skills",
+      "path": "user-skills/grill-me/SKILL.md",
+      "version": "1.0.0",
+      "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\"."
+    },
+    "handoff": {
+      "group": "user-skills",
+      "path": "user-skills/handoff/SKILL.md",
+      "version": "1.0.0",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up, referencing existing artifacts (PRDs, plans, ADRs, issues, commits, diffs) by path or URL instead of duplicating them. Use whenever the user wants to hand off to a fresh agent, is ending a session mid-task, asks for a handoff doc or a summary of state, decisions and next steps for the next session, or starts a new session that picks up prior work."
+    },
+    "hermes": {
+      "group": "user-skills",
+      "path": "user-skills/hermes",
+      "version": "1.0",
+      "description": "Multi-skill package bundling 73 skill specifications (android-flashing-tools, android-scp-transfer, apple-notes, apple-reminders, ...).",
+      "nested_skills": [
+        "user-skills/hermes/android-tools/android-flashing-tools/SKILL.md",
+        "user-skills/hermes/android-tools/android-scp-transfer/SKILL.md",
+        "user-skills/hermes/apple/apple-notes/SKILL.md",
+        "user-skills/hermes/apple/apple-reminders/SKILL.md",
+        "user-skills/hermes/apple/findmy/SKILL.md",
+        "user-skills/hermes/apple/imessage/SKILL.md",
+        "user-skills/hermes/autonomous-ai-agents/claude-code/SKILL.md",
+        "user-skills/hermes/autonomous-ai-agents/codex/SKILL.md",
+        "user-skills/hermes/autonomous-ai-agents/computer-use/SKILL.md",
+        "user-skills/hermes/autonomous-ai-agents/hermes-agent/SKILL.md",
+        "user-skills/hermes/autonomous-ai-agents/opencode/SKILL.md",
+        "user-skills/hermes/creative/architecture-diagram/SKILL.md",
+        "user-skills/hermes/creative/ascii-art/SKILL.md",
+        "user-skills/hermes/creative/ascii-video/SKILL.md",
+        "user-skills/hermes/creative/baoyu-infographic/SKILL.md",
+        "user-skills/hermes/creative/claude-design/SKILL.md",
+        "user-skills/hermes/creative/comfyui/SKILL.md",
+        "user-skills/hermes/creative/design-md/SKILL.md",
+        "user-skills/hermes/creative/excalidraw/SKILL.md",
+        "user-skills/hermes/creative/humanizer/SKILL.md",
+        "user-skills/hermes/creative/manim-video/SKILL.md",
+        "user-skills/hermes/creative/p5js/SKILL.md",
+        "user-skills/hermes/creative/popular-web-designs/SKILL.md",
+        "user-skills/hermes/creative/pretext/SKILL.md",
+        "user-skills/hermes/creative/sketch/SKILL.md",
+        "user-skills/hermes/creative/songwriting-and-ai-music/SKILL.md",
+        "user-skills/hermes/creative/touchdesigner-mcp/SKILL.md",
+        "user-skills/hermes/email/himalaya/SKILL.md",
+        "user-skills/hermes/github/codebase-inspection/SKILL.md",
+        "user-skills/hermes/github/github-auth/SKILL.md",
+        "user-skills/hermes/github/github-code-review/SKILL.md",
+        "user-skills/hermes/github/github-issues/SKILL.md",
+        "user-skills/hermes/github/github-pr-workflow/SKILL.md",
+        "user-skills/hermes/github/github-repo-management/SKILL.md",
+        "user-skills/hermes/media/gif-search/SKILL.md",
+        "user-skills/hermes/media/songsee/SKILL.md",
+        "user-skills/hermes/media/youtube-content/SKILL.md",
+        "user-skills/hermes/mlops/evaluation/evaluating-llms-harness/SKILL.md",
+        "user-skills/hermes/mlops/evaluation/weights-and-biases/SKILL.md",
+        "user-skills/hermes/mlops/huggingface-hub/SKILL.md",
+        "user-skills/hermes/mlops/inference/llama-cpp/SKILL.md",
+        "user-skills/hermes/mlops/inference/serving-llms-vllm/SKILL.md",
+        "user-skills/hermes/note-taking/obsidian/SKILL.md",
+        "user-skills/hermes/productivity/agy-gdrive-backup/SKILL.md",
+        "user-skills/hermes/productivity/airtable/SKILL.md",
+        "user-skills/hermes/productivity/docx/SKILL.md",
+        "user-skills/hermes/productivity/google-workspace/SKILL.md",
+        "user-skills/hermes/productivity/maps/SKILL.md",
+        "user-skills/hermes/productivity/nano-pdf/SKILL.md",
+        "user-skills/hermes/productivity/notion/SKILL.md",
+        "user-skills/hermes/productivity/ocr-and-documents/SKILL.md",
+        "user-skills/hermes/productivity/pdf/SKILL.md",
+        "user-skills/hermes/productivity/powerpoint/SKILL.md",
+        "user-skills/hermes/productivity/teams-meeting-pipeline/SKILL.md",
+        "user-skills/hermes/productivity/xlsx/SKILL.md",
+        "user-skills/hermes/research/arxiv/SKILL.md",
+        "user-skills/hermes/research/blogwatcher/SKILL.md",
+        "user-skills/hermes/research/llm-wiki/SKILL.md",
+        "user-skills/hermes/research/polymarket/SKILL.md",
+        "user-skills/hermes/research/research-paper-writing/SKILL.md",
+        "user-skills/hermes/smart-home/openhue/SKILL.md",
+        "user-skills/hermes/social-media/xurl/SKILL.md",
+        "user-skills/hermes/software-development/dogfood/SKILL.md",
+        "user-skills/hermes/software-development/hermes-agent-skill-authoring/SKILL.md",
+        "user-skills/hermes/software-development/inspecting-hermes-desktop-dom/SKILL.md",
+        "user-skills/hermes/software-development/node-inspect-debugger/SKILL.md",
+        "user-skills/hermes/software-development/plan/SKILL.md",
+        "user-skills/hermes/software-development/python-debugpy/SKILL.md",
+        "user-skills/hermes/software-development/requesting-code-review/SKILL.md",
+        "user-skills/hermes/software-development/simplify-code/SKILL.md",
+        "user-skills/hermes/software-development/spike/SKILL.md",
+        "user-skills/hermes/software-development/systematic-debugging/SKILL.md",
+        "user-skills/hermes/software-development/test-driven-development/SKILL.md"
+      ]
+    },
+    "high-precision-engineering": {
+      "group": "user-skills",
+      "path": "user-skills/high-precision-engineering/SKILL.md",
+      "version": "1.0",
+      "description": "Enforces a disciplined 4-step execution workflow and tool-selection matrix for high-precision, verifiable engineering tasks. Use for all complex code modifications."
+    },
+    "hybrid-architect": {
+      "group": "user-skills",
+      "path": "user-skills/hybrid-architect/SKILL.md",
+      "version": "1.0.0",
+      "description": "Standard Operating Procedure for the Unified Asymmetric Hybrid Cognitive Architecture combining Frontier Brain reasoning, Delta-AST context compression, zero-token worker execution, and deterministic verification gates.",
+      "triggers": [
+        "\"CODING.COMPLEX_LOGIC\"",
+        "\"ARCHITECT.SYSTEM_DESIGN\"",
+        "\"DEBUG.TRACE_FAILURE\""
+      ]
+    },
+    "interview": {
+      "group": "user-skills",
+      "path": "user-skills/interview/SKILL.md",
+      "version": "2.11.2",
+      "description": "Phase 1 of building a Claude Managed Agent — interview the founder about the one job the agent should do, then produce a build sheet (CMA primitives table + v1/v2 deferrals + eval plan) WITHOUT needing their API key yet. Use when the user says \"help me scope an agent\", \"I have an idea for an agent\", \"what should this agent be\", or when the orchestrator routes phase=interview. Drives the six intake slots (job, trigger, inputs, actions, definition-of-done, recurrence) via AskUserQuestion, maps them to primitives with interview_planner.py, assembles build-sheet.json with build_sheet_builder.py, and validates limits with primitives_validator.py. Connectors are mockable in v0 (schema-true custom tools); real MCP servers become v1 deferrals. Distinct from stage-launch (which turns the sheet into payloads)."
+    },
+    "jetpack-compose-performance": {
+      "group": "user-skills",
+      "path": "user-skills/jetpack-compose-performance/SKILL.md",
+      "version": "1.0",
+      "description": "Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag."
+    },
+    "js-agent": {
+      "group": "user-skills",
+      "path": "user-skills/js-agent/SKILL.md",
+      "version": "1.0.0",
+      "description": "Paradigm for Node.js Sub-Agent Orchestration for massive boilerplate, procedural generation, and cross-environment file syncing.",
+      "triggers": [
+        "\"CODING.BOILERPLATE_MULTI\"",
+        "\"CODING.LOCAL_FIRST\""
+      ]
+    },
+    "karpathy-coder": {
+      "group": "user-skills",
+      "path": "user-skills/karpathy-coder/SKILL.md",
+      "version": "2.9.0",
+      "description": "Use when writing, reviewing, or committing code to enforce Karpathy's 4 coding principles — surface assumptions before coding, keep it simple, make surgical changes, define verifiable goals. Triggers on \"review my diff\", \"check complexity\", \"am I overcomplicating this\", \"karpathy check\", \"before I commit\", or any code quality concern where the LLM might be overcoding."
+    },
+    "kernelsu-android-ops": {
+      "group": "user-skills",
+      "path": "user-skills/kernelsu-android-ops/SKILL.md",
+      "version": "1.0",
+      "description": ">- Runbook for diagnosing KernelSU / KernelSU-Next root issues, kernel panics, and module conflicts on Android GKI devices (e.g. `android16-6.1` and `android17-6.18` GKI branches). Use when su fails, KernelSU Manager freezes/reboots, or installing/configuring Zygisk, Play Integrity, HMA-OSS, TreatWheel, TEESimulator, or boot-patch LKMs."
+    },
+    "knowledge-gate": {
+      "group": "user-skills",
+      "path": "user-skills/knowledge-gate/SKILL.md",
+      "version": "1.1.0",
+      "description": "Unified intelligent router that classifies tasks, synthesizes cross-skill context, routes to optimal toolchain, enforces verification gates, and commits telemetry. The central nervous system of the workspace.",
+      "triggers": [
+        "\"classification\"",
+        "\"routing\"",
+        "\"synthesis\"",
+        "\"enforcement\""
+      ],
+      "depends_on": [
+        "hybrid-architect",
+        "polymath-core",
+        "polymath-jage",
+        "syntycode",
+        "muse-agent",
+        "polymath-ai-subagent",
+        "tokenharbor-agent",
+        "js-agent",
+        "safe-filesystem",
+        "init",
+        "qa-analyzer",
+        "nemotron-agent"
+      ]
+    },
+    "leanback-to-compose-tv-migration": {
+      "group": "user-skills",
+      "path": "user-skills/leanback-to-compose-tv-migration/SKILL.md",
+      "version": "1.0",
+      "description": "Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV (androidx.tv). Use this skill for Leanback to Compose migrations, including browse screen, settings screen, authentication screen, login screen, or video playback screen migrations, or when replacing BrowseSupportFragment, LeanbackSettingsFragment, PreferenceFragment, BaseLeanbackPreferenceFragmentCompat, VideoSupportFragment, GuidedStepSupportFragment, SearchSupportFragment, VerticalGridSupportFragment, Presenter, ArrayObjectAdapter, or CursorMapper with modern Compose equivalents, implementing immersive carousels with focus memory, Media3 video playback with PlayerSurface, or custom 10-foot hero layouts."
+    },
+    "litert-runtime": {
+      "group": "user-skills",
+      "path": "user-skills/litert-runtime/SKILL.md",
+      "version": "1.0",
+      "description": "Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin using the CompiledModel API on CPU and GPU. Use this skill for any Android LiteRT or .tflite task, including Gradle setup, image classification or vision/audio/embedding helpers, TensorBuffer reuse, Bitmap preprocessing, AndroidViewModel GPU-to-CPU fallback with warm-up on a single-thread dispatcher, migrating from legacy org.tensorflow.lite.Interpreter or GpuDelegate, and latency benchmarking. Don't use for running generative text LLMs with .litertlm files or for Python model conversion."
+    },
+    "llm-cost-optimizer": {
+      "group": "user-skills",
+      "path": "user-skills/llm-cost-optimizer/SKILL.md",
+      "version": "1.0",
+      "description": "Use proactively whenever LLM API costs come up -- or should. Triggers include: 'my AI costs are too high', 'optimize token usage', 'which model should I use', 'LLM spend is out of control', 'implement prompt caching', 'we're about to launch an AI feature', 'build me an AI endpoint'. Don't wait for an explicit cost complaint -- if someone is building an AI feature, designing an LLM endpoint, or choosing between models, cost architecture belongs in the conversation. Apply immediately when any of these are true: a system prompt appears that exceeds a few hundred tokens, all requests are hitting the same model, max_tokens is not set, or no per-feature cost logging exists. NOT for RAG pipeline design (use rag-architect). NOT for improving prompt quality or effectiveness (use senior-prompt-engineer)."
+    },
+    "loop-library": {
+      "group": "user-skills",
+      "path": "user-skills/loop-library/SKILL.md",
+      "version": "1.0",
+      "description": "Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and handoffs. Use when a user asks to analyze a codebase for potential loops, mine coding-thread history for work done more than once, turn repeated engineering work into a loop, find or recommend a published loop, create a recurring agent workflow or automation cadence, turn an outcome into a bounded copy-ready loop, or review an existing loop for weak checks, unsafe authority, unbounded repetition, stale state, or unclear stopping behavior."
+    },
+    "mcp-builder": {
+      "group": "user-skills",
+      "path": "user-skills/mcp-builder/SKILL.md",
+      "version": "1.0",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK)."
+    },
+    "mcp-server-builder": {
+      "group": "user-skills",
+      "path": "user-skills/mcp-server-builder/SKILL.md",
+      "version": "1.0",
+      "description": "Design and ship production-ready MCP (Model Context Protocol) servers from OpenAPI contracts instead of hand-written tool wrappers. Python and TypeScript support, schema validation, safe evolution. Use when exposing an existing API as an MCP server, building tool integrations for Claude or Codex or Cursor, or scaffolding an MCP project from scratch."
+    },
+    "media3-cast-integration": {
+      "group": "user-skills",
+      "path": "user-skills/media3-cast-integration/SKILL.md",
+      "version": "1.0",
+      "description": "Implements Google Cast support in Android apps using Jetpack Media3. Handles adding build dependencies, updating manifest, configuring OptionsProvider, and managing CastPlayer or RemoteCastPlayer for playback in both Compose and View-based UIs. Use when adding Cast functionality or migrating from legacy Cast SDK to Media3 Cast."
+    },
+    "migrate-xml-views-to-jetpack-compose": {
+      "group": "user-skills",
+      "path": "user-skills/migrate-xml-views-to-jetpack-compose/SKILL.md",
+      "version": "1.0",
+      "description": "Provides a structured workflow for migrating an Android XML View to Jetpack Compose. This skill details the step-by-step process, from planning and dependency setup, to theming and layout migration, validation and XML cleanup. Use this skill when you need to migrate an XML View to Jetpack Compose in an Android project. It solves the problem of converting the UI of a legacy XML View into modern, declarative Compose components while maintaining interoperability."
+    },
+    "ml-best-practices": {
+      "group": "user-skills",
+      "path": "user-skills/ml-best-practices/SKILL.md",
+      "version": "1.0",
+      "description": "| CRITICAL RULE: You MUST use this skill whenever the task involves any machine learning tasks or data analysis. Use this skill if the user's prompt or requirements mention any of the following: * Clustering * Classification * Regression * Time series forecasting * Statistical testing * Model comparison * ML * Data analysis SQL/BigQuery ML HANDOFF: If the user requires a SQL solution, use this skill to dictate the ANALYSIS STEPS (e.g., markdown analysis cells, visualization logic), but defer to `bigquery` for all SQL syntax."
+    },
+    "ml-kit-genai-prompt-api": {
+      "group": "user-skills",
+      "path": "user-skills/ml-kit-genai-prompt-api/SKILL.md",
+      "version": "1.0",
+      "description": "Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use structured output with Prompt API, implement prefix caching, optimize the current prompt, or apply best practices.\""
+    },
+    "muse-agent": {
+      "group": "user-skills",
+      "path": "user-skills/muse-agent/SKILL.md",
+      "version": "1.0",
+      "description": "Advanced Zero-Defect Autonomous Coding Agent powered 100% by Muse Spark 1.3 Free on OpenCode. Zero cloud token consumption with built-in AST verification gates and automated self-repair."
+    },
+    "muse-subagent": {
+      "group": "user-skills",
+      "path": "user-skills/muse-subagent/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for securely delegating coding tasks to Muse AI as a native conversational sub-agent using the OS-Free TypeScript Binary."
+    },
+    "native-reasoning-lifecycle": {
+      "group": "user-skills",
+      "path": "user-skills/native-reasoning-lifecycle/SKILL.md",
+      "version": "2.0.0",
+      "description": ">- Standard Operating Procedure enforcing a strict 4-phase cognitive lifecycle (Context Injection -> Research -> Strategy -> Execution) with native SQLite DB state injection, HyperTeam pre-compilation, and Leviathan Mesh integration for complex engineering tasks."
+    },
+    "navigation-3": {
+      "group": "user-skills",
+      "path": "user-skills/navigation-3/SKILL.md",
+      "version": "1.0",
+      "description": "Learn how to install and migrate to Jetpack Navigation 3, and how to implement features and patterns such as deep links, multiple backstacks, scenes (dialogs, bottom sheets, list-detail, two-pane, supporting pane), conditional navigation (such as logged-in navigation versus anonymous), returning results from flows, integration with Hilt, ViewModel, Kotlin, and view interoperability."
+    },
+    "navigation-event": {
+      "group": "user-skills",
+      "path": "user-skills/navigation-event/SKILL.md",
+      "version": "1.0",
+      "description": "Intercept back gestures and run Predictive Back animations using the NavigationEvent (androidx.navigationevent) library in Compose Android. Handles Activity setup, parent-child dispatcher scoping in `ViewPagers` or tabs, Compose `NavigationBackHandler`, and migration from legacy `BackHandler` on SDK 36+."
+    },
+    "nemotron-agent": {
+      "group": "user-skills",
+      "path": "user-skills/nemotron-agent/SKILL.md",
+      "version": "1.0",
+      "description": "Advanced Autonomous Reasoning and Coding Agent powered 100% by NVIDIA Nemotron 3 Ultra Free on OpenCode. Specialized for complex engineering, architectural planning, and deep algorithmic synthesis with zero cloud token consumption and 3-Tier deterministic verification gates."
+    },
+    "notebook-guidance": {
+      "group": "user-skills",
+      "path": "user-skills/notebook-guidance/SKILL.md",
+      "version": "1.0",
+      "description": "|- This skill guides the use of Jupyter notebooks for data analysis, exploration, and visualization, particularly with BigQuery. It outlines best practices for notebook execution and validation (supporting both cell-by-cell execution and full notebook generation depending on tool availability), library installation, and structuring notebooks for clarity. It also covers specific rules for data cleaning, plotting, and integrating with BigQuery SQL and machine learning workflows. Relevant when any of the following conditions are true: 1. The user request involves a data analysis, data exploration, data visualization, or data insights task that requires multiple steps, queries, or visualizations to answer. 2. The user explicitly requests a notebook (.ipynb). 3. You are creating, editing, or executing cells in a Jupyter notebook. 4. You need to query BigQuery from within a notebook. DO NOT use the Python BigQuery client library; instead, you MUST use the `%%bqsql` magics explained in this skill."
+    },
+    "npm-package-publishing": {
+      "group": "user-skills",
+      "path": "user-skills/npm-package-publishing/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for packaging, validating, and publishing NPM libraries via GitHub Actions CI/CD and Android Termux PTY automation with 2FA handling."
+    },
+    "omniswarm-mesh-orchestrator": {
+      "group": "user-skills",
+      "path": "user-skills/omniswarm-mesh-orchestrator/SKILL.md",
+      "version": "1.0",
+      "description": "Autonomous multi-device swarm mesh orchestrator. Automatically provisions permanent Antigravity system rules, handles Zero-HIL communication between PC and mobile edge nodes (Android Termux), dispatches remote tasks, and monitors live telemetry over the Virtual Hub."
+    },
+    "performance-profiler": {
+      "group": "user-skills",
+      "path": "user-skills/performance-profiler/SKILL.md",
+      "version": "1.0",
+      "description": "Systematic performance profiling for Node.js, Python, and Go applications. Identifies CPU, memory, and I/O bottlenecks, generates flamegraphs, analyzes bundle sizes, optimizes database queries, runs load tests with k6 and Artillery. Always measures before and after. Use when investigating a slow endpoint, planning a performance budget, or hunting a memory leak in production."
+    },
+    "piuu-c-native-core": {
+      "group": "user-skills",
+      "path": "user-skills/piuu-c-native-core/SKILL.md",
+      "version": "1.0",
+      "description": "POSIX C native shared library integration (libpiuu_core.so), 16KB page-alignment, zero-copy JNI memory arena buffers, and SELinux fallback system telemetry parsing for Android launchers."
+    },
+    "piuu-compose-launcher-ui": {
+      "group": "user-skills",
+      "path": "user-skills/piuu-compose-launcher-ui/SKILL.md",
+      "version": "1.0",
+      "description": "Jetpack Compose 4-column Android standard grid, 2D matrix widget resizing, raw wallpaper background view, status bar padding fit, and responsive visual theme palettes."
+    },
+    "piuu-electron-desktop-studio": {
+      "group": "user-skills",
+      "path": "user-skills/piuu-electron-desktop-studio/SKILL.md",
+      "version": "1.0",
+      "description": "Electron desktop creator studio (piuu-studio-desktop), RSA signed .piuu zip bundle archive compiler, contextBridge IPC preload bridge, and live 60fps canvas phone simulator."
+    },
+    "piuu-pip-side-edge-assist": {
+      "group": "user-skills",
+      "path": "user-skills/piuu-pip-side-edge-assist/SKILL.md",
+      "version": "1.0",
+      "description": "Floating side-edge bar assist, vertical edge dragging, top drop removal header zone, persistent Notes repository, and quick app switcher."
+    },
+    "play-billing-library-version-upgrade": {
+      "group": "user-skills",
+      "path": "user-skills/play-billing-library-version-upgrade/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill when upgrading or migrating an Android project from any legacy Google Play Billing Library (PBL) version to the latest stable version of PBL."
+    },
+    "play-policy-insights": {
+      "group": "user-skills",
+      "path": "user-skills/play-policy-insights/SKILL.md",
+      "version": "1.0",
+      "description": "Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store declarations to generate deterministic compliance reports, identifying undeclared data collection, architectural risks, and missing disclosures across Permissions and APIs Hygiene, User Account and Identity, and Data Safety and Privacy domains."
+    },
+    "polymath-ai": {
+      "group": "user-skills",
+      "path": "user-skills/polymath-ai/SKILL.md",
+      "version": "1.0",
+      "description": "Enterprise Local Model Runtime Manager combining Google LiteRT-LM (Mali-G610 GPU) and Native Llama C-ABI with Wake->Execute->Sleep lifecycle."
+    },
+    "polymath-ai-subagent": {
+      "group": "user-skills",
+      "path": "user-skills/polymath-ai-subagent/SKILL.md",
+      "version": "1.0.0",
+      "description": "Standard Operating Procedure for delegating coding sub-tasks to the on-device Polymath-AI runtime (Gemma 2B/4B, SmolLM2, Phi-3) to conserve cloud API tokens.",
+      "triggers": [
+        "\"CODING.LOCAL_FIRST\"",
+        "\"CODING.BOILERPLATE_MULTI\""
+      ]
+    },
+    "polymath-core": {
+      "group": "user-skills",
+      "path": "user-skills/polymath-core/SKILL.md",
+      "version": "1.0",
+      "description": ">- Deep developer workkit, telemetry engine, and hardware HUD for Polymath & NodeOS environments. Use to inspect hardware metrics (Dimensity 7200 Pro, Mali-G610, battery, memory), manage intake/habit counters, monitor NodeOS AST topology (agy_nodeos.db), and capture agent session telemetry."
+    },
+    "polymath-jage": {
+      "group": "user-skills",
+      "path": "user-skills/polymath-jage/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for using polymath-jage, the zero-dependency semantic AST version control and swarm orchestration codebase manager."
+    },
+    "polymath-js-extester": {
+      "group": "user-skills",
+      "path": "user-skills/polymath-js-extester/SKILL.md",
+      "version": "1.0",
+      "description": "Guide for testing Polymath JS Extensions natively using the real Android app engine."
+    },
+    "pr-review-expert": {
+      "group": "user-skills",
+      "path": "user-skills/pr-review-expert/SKILL.md",
+      "version": "1.0",
+      "description": "Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs."
+    },
+    "project-cloud-backup": {
+      "group": "user-skills",
+      "path": "user-skills/project-cloud-backup/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for zero-archive Google Drive cloud backup, Move-on-Write versioning, atomic in-place restoration, and project.meta.json lifecycle management using pcloud and restore."
+    },
+    "prompt-optimizer": {
+      "group": "user-skills",
+      "path": "user-skills/prompt-optimizer/SKILL.md",
+      "version": "1.0",
+      "description": "Standard Operating Procedure for using a fast subagent to perfectly structure raw user thoughts into an AI meta-prompt."
+    },
+    "r8-analyzer": {
+      "group": "user-skills",
+      "path": "user-skills/r8-analyzer/SKILL.md",
+      "version": "1.0",
+      "description": "Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use when developers want to optimize their app's size, remove redundant or overly broad keep rules, or troubleshoot Proguard configurations."
+    },
+    "research": {
+      "group": "user-skills",
+      "path": "user-skills/research/SKILL.md",
+      "version": "1.0",
+      "description": "Default entry point for any research request — a hybrid router that classifies the question deterministically and either delegates to a specialist research skill (pulse for trends/sentiment, grants for NIH funding, litreview for academic literature, syllabus for course reading, patent for prior-art + IP landscape, dossier for entity research, deepread for evidence-first reading of supplied documents) or runs its own plan-decompose-multi-source-search-synthesize-cite fallback workflow when no specialist matches. Always surfaces the routing decision so users can override. Use when the user makes any research request that doesn't obviously match a more-specific specialist skill (e.g., \"research [topic]\", \"look into [topic]\", \"what do we know about [topic]\", \"investigate [topic]\", \"find me information on [topic]\", \"do some research on [topic]\", \"I need to understand [topic]\"). Output is a markdown briefing (default) or .docx document (on request) with full citations and an audit log."
+    },
+    "restore-credentials": {
+      "group": "user-skills",
+      "path": "user-skills/restore-credentials/SKILL.md",
+      "version": "1.0",
+      "description": "Provides knowledge and workflows to implement Android's Restore Credentials feature using the androidx.credentials library. Use this skill to create, sign in with, and delete restore keys, enabling silent user sign-in on new devices after a restore. It covers version compatibility, dependencies, server-side prerequisites, and the complete client-side implementation for creating, retrieving, and clearing restore keys."
+    },
+    "run-without-you": {
+      "group": "user-skills",
+      "path": "user-skills/run-without-you/SKILL.md",
+      "version": "2.11.2",
+      "description": "Phase 4 of building a Claude Managed Agent — make it run without you. Turn a graded agent into a recurring scheduled deployment (POSIX-cron), an event-driven curl trigger, or confirmed on-demand use, then finalize the versioned roadmap. Use when the user says \"run it every morning\", \"put it on a schedule\", \"nightly\", \"weekly\", \"automate this\", \"make it recurring\", or when the orchestrator routes phase=run-without-you. deployment_builder.py builds the POST /v1/deployments payload (initial_events must include user.message; optionally nests a user.define_outcome so each firing self-grades); cron_validator.py validates the 5-field cron + IANA timezone and prints the wall-clock DST note; next_directions_writer.py writes NEXT-DIRECTIONS.md. No tool makes API calls — the deployment is created via BYOK curl. Distinct from grade-iterate (the in-session loop) and wrap-up (closeout)."
+    },
+    "security-guidance": {
+      "group": "user-skills",
+      "path": "user-skills/security-guidance/SKILL.md",
+      "version": "1.0",
+      "description": "PreToolUse security-anti-pattern hook for Claude Code. Catches 12 common security risks (command injection, XSS, SQL injection, unsafe deserialization, GitHub Actions workflow injection, eval/new Function code injection) BEFORE the Edit/Write/MultiEdit operation completes. Session-state caching prevents duplicate warnings on the same file+rule combo. Stdlib only — no dependencies. Use when you want a safety net during Claude Code sessions that touch security-sensitive code (auth, payments, user input handling, IaC). Disable with ENABLE_SECURITY_REMINDER=0 if you need to perform a verified-safe operation that would otherwise trip a pattern. Triggers — \"add security hook\", \"block unsafe code\", \"detect command injection before write\", \"prevent SQL injection patterns\", \"security warning hook\"."
+    },
+    "self-eval": {
+      "group": "user-skills",
+      "path": "user-skills/self-eval/SKILL.md",
+      "version": "1.0",
+      "description": "Honestly evaluate AI work quality using a two-axis scoring system. Use after completing a task, code review, or work session to get an unbiased assessment. Detects score inflation, forces devil's advocate reasoning, and persists scores across sessions."
+    },
+    "semantic-web-browsing": {
+      "group": "user-skills",
+      "path": "user-skills/semantic-web-browsing/SKILL.md",
+      "version": "1.0",
+      "description": ">- Actionable workflow and implementation guide for agentic web browsing, terminal web browsing, semantic AXTree extraction, deterministic Ref ID interactions, and anti-noise content extraction derived from Google DeepMind research and modern autonomous web agent architectures."
+    },
+    "senior-architect": {
+      "group": "user-skills",
+      "path": "user-skills/senior-architect/SKILL.md",
+      "version": "1.0",
+      "description": "This skill should be used when the user asks to \"design system architecture\", \"evaluate microservices vs monolith\", \"create architecture diagrams\", \"analyze dependencies\", \"choose a database\", \"plan for scalability\", \"make technical decisions\", or \"review system design\". Use for architecture decision records (ADRs), tech stack evaluation, system design reviews, dependency analysis, and generating architecture diagrams in Mermaid, PlantUML, or ASCII format."
+    },
+    "senior-backend": {
+      "group": "user-skills",
+      "path": "user-skills/senior-backend/SKILL.md",
+      "version": "1.0",
+      "description": "Designs and implements backend systems including REST APIs, microservices, database architectures, authentication flows, and security hardening. Use when the user asks to \"design REST APIs\", \"optimize database queries\", \"implement authentication\", \"build microservices\", \"review backend code\", \"set up GraphQL\", \"handle database migrations\", or \"load test APIs\". Covers Node.js/Express/Fastify development, PostgreSQL optimization, API security, and backend architecture patterns."
+    },
+    "senior-security": {
+      "group": "user-skills",
+      "path": "user-skills/senior-security/SKILL.md",
+      "version": "1.0",
+      "description": "Use when the user asks for STRIDE threat modeling, DREAD risk scoring, data-flow-diagram threat analysis, or a quick secret scan — or when a security request needs routing to the right specialist skill (pen-testing, incident response, cloud posture, red team, AI security, threat hunting, secure code review). This skill owns threat modeling; everything else routes to a sibling."
+    },
+    "session-handoff": {
+      "group": "user-skills",
+      "path": "user-skills/session-handoff/SKILL.md",
+      "version": "1.0.0",
+      "description": "Write a handoff document so a fresh session or another agent can pick up exactly where this one left off: goal, current state, decisions, next steps and the skills to load, referencing existing files instead of copying them, with secrets redacted before saving. Use whenever the user is ending a session, switching machines, running low on context, or asks for a handoff, a handoff doc, a 'pick up where we left off' summary, or to compact the conversation for next time. Saves to a location the user picks on first run (OS temp, home folder or per-project .handoff/) and can auto-load the latest handoff at the next session start."
+    },
+    "ship-gate": {
+      "group": "user-skills",
+      "path": "user-skills/ship-gate/SKILL.md",
+      "version": "1.0.0",
+      "description": "> Pre-production audit that scans a codebase for security, database, deployment, code quality, AI/LLM, dependency, frontend, and observability issues. Intercepts deploy commands and blocks until critical items pass. Stack-agnostic. Use for \"run ship gate\", \"am I ready to ship\", \"pre-launch audit\", \"can I deploy\", \"push to production\", \"go live checklist\", \"preflight check\". Not for CI/CD setup or infra provisioning."
+    },
+    "skill-doctor": {
+      "group": "user-skills",
+      "path": "user-skills/skill-doctor/SKILL.md",
+      "version": "1.0.0",
+      "description": "Use when the user wants their agent setup graded from real conversation history, asks which installed skills are actually working, or wants evidence-backed skill edits — scores recent local Claude Code / Codex sessions against efficiency and code-quality rubrics, then drafts skill changes gated by a deterministic aggregator and renders one local shareable report."
+    },
+    "spec-driven-workflow": {
+      "group": "user-skills",
+      "path": "user-skills/spec-driven-workflow/SKILL.md",
+      "version": "1.0",
+      "description": "Use when the user asks to write specs before code, define acceptance criteria, plan features before implementation, generate tests from specifications, or follow spec-first development practices."
+    },
+    "stage-launch": {
+      "group": "user-skills",
+      "path": "user-skills/stage-launch/SKILL.md",
+      "version": "2.11.2",
+      "description": "Phase 2 of building a Claude Managed Agent — turn a validated build sheet into exact API payloads and a resumable BYOK curl launch script, then launch (environment → agent → session → kickoff) using the founder's OWN Anthropic key. Use when the user says \"launch it\", \"deploy the agent\", \"create the agent now\", or when the orchestrator routes phase=stage-launch. payload_generator.py emits the four ordered payloads; launch_script_writer.py writes launch.sh that reads $ANTHROPIC_API_KEY at runtime and never embeds it; payload_validator.py runs a pre-launch check including an API-key-leak scan. No tool in this skill makes network calls — the user runs launch.sh themselves. Distinct from interview (planning) and grade-iterate (the outcome loop)."
+    },
+    "styles": {
+      "group": "user-skills",
+      "path": "user-skills/styles/SKILL.md",
+      "version": "1.0",
+      "description": "Use this skill to integrate the Jetpack Compose Styles API into an Android project. This skill guides you through upgrading dependencies, setting up component themes, making custom components styleable, and migrating existing layout properties to use unified styles. Migrate custom design system components, replace hard coded parameters with Style attributes, and use Modifier.styleable for interaction states."
+    },
+    "synaptic-hyper-mesh": {
+      "group": "user-skills",
+      "path": "user-skills/synaptic-hyper-mesh/SKILL.md",
+      "version": "1.0",
+      "description": "Expert guidance and standard operating procedures for building offline-first cognitive intelligence engines, procedural fractal UI generators, and local agent swarm brokers. Use when designing decentralized autonomous systems, cognitive load balancers, or mathematical design systems."
+    },
+    "syntycode": {
+      "group": "user-skills",
+      "path": "user-skills/syntycode/SKILL.md",
+      "version": "4.0.0",
+      "description": ">- Standard Operating Procedure for the SyntyCode Real-World AST Agent Coding Engine. Instructs agents on how to index codebases, search symbols, extract token-budgeted outlines, trace cross-file callers, validate syntax, and safely replace AST symbols with validation gates.",
+      "triggers": [
+        "\"CODING.REFACTOR_SAFE\"",
+        "\"CODING.LOCAL_FIRST\""
+      ]
+    },
+    "system-design": {
+      "group": "user-skills",
+      "path": "user-skills/system-design/SKILL.md",
+      "version": "1.0",
+      "description": ">- Use this skill to optimize your system design domain protocol. Apply your native reasoning system to architect scalable systems."
+    },
+    "targeted-search": {
+      "group": "user-skills",
+      "path": "user-skills/targeted-search/SKILL.md",
+      "version": "1.0",
+      "description": "Cheatsheet and procedure for performing fast, offline, and targeted file searches in Android Termux environments without unbounded directory scans."
+    },
+    "terminal-browser": {
+      "group": "user-skills",
+      "path": "user-skills/terminal-browser/SKILL.md",
+      "version": "1.0",
+      "description": "Operate the native Terminal Browser (tb) for fast-path web content negotiation, 60 FPS TUI browsing, accessibility tree (AXTree) reduction with Ref IDs, embedded Model Context Protocol (MCP) server, and automated form dispatching."
+    },
+    "system-skills/termux-environment": {
+      "group": "system-skills",
+      "path": "system-skills/termux-environment/SKILL.md",
+      "version": "1.0",
+      "description": "Operating system rules, path mapping, capabilities, package management, and Termux API integration for Android Termux environment."
+    },
+    "user-skills/termux-environment": {
+      "group": "user-skills",
+      "path": "user-skills/termux-environment/SKILL.md",
+      "version": "1.0",
+      "description": "Operating system rules, path mapping, capabilities, package management, and Termux API integration for Android Termux environment. Use when running terminal commands, managing packages, or configuring workflows in Android Termux environments."
+    },
+    "testing-setup": {
+      "group": "user-skills",
+      "path": "user-skills/testing-setup/SKILL.md",
+      "version": "1.0",
+      "description": "Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests."
+    },
+    "tokenharbor-agent": {
+      "group": "user-skills",
+      "path": "user-skills/tokenharbor-agent/SKILL.md",
+      "version": "1.0.0",
+      "description": "Autonomous Coding Agent powered 100% by TokenHarbor free models (Claude Haiku 5.5, DeepSeek V4.1 Flash, MiMo V2.6). Use to delegate coding, review, and execution tasks with zero cloud token consumption."
+    },
+    "typesafe-ai": {
+      "group": "user-skills",
+      "path": "user-skills/typesafe-ai/SKILL.md",
+      "version": "1.0",
+      "description": "> Build AI-powered software with TypeSafe: small units of AI intelligence you can use like programming primitives. Its System One models, including Jev, turn natural language and application state into typed judgments and probabilities that code can combine. Use when a feature needs programmable common sense, when brainstorming what AI could make possible in an app, or when an LLM prompt-and-parse step could become a structured decision. Applications include routing, ranking, extraction, verification, and interactive experiences; these are starting points, not the limits. Read live docs and cookbooks to find useful patterns and discover new combinations."
+    },
+    "verified-email": {
+      "group": "user-skills",
+      "path": "user-skills/verified-email/SKILL.md",
+      "version": "1.0",
+      "description": "Provides a complete workflow for implementing verified email retrieval on Android Credential Manager API. Use this skill to integrate a secure, OTP-less email verification flow into an Android app. This skill solves the problem of high-friction sign-up processes by leveraging cryptographically verified credentials from trusted providers like Google."
+    },
+    "wear-compose-m3": {
+      "group": "user-skills",
+      "path": "user-skills/wear-compose-m3/SKILL.md",
+      "version": "1.0",
+      "description": "Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) watch and wearable apps. Covers creating, updating, and migrating projects (Material 2.5 and Horologist migration) using androidx.wear.compose.material3, androidx.wear.compose.foundation, and androidx.wear.compose.navigation3, including AppScaffold, ScreenScaffold, TransformingLazyColumn, ambient mode, and previews."
+    },
+    "wear-widgets": {
+      "group": "user-skills",
+      "path": "user-skills/wear-widgets/SKILL.md",
+      "version": "1.0",
+      "description": "Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidget, GlanceWearWidgetService, WearWidgetDocument, Remote Compose UI primitives (RemoteColumn, RemoteRow, RemoteBox, RemoteText, RemoteImage, RemoteButton), local state with rememberMutableRemoteInt and valueChange, click actions with pendingIntentAction, widget provider XML containers (SMALL and LARGE), rectangular widget picker PNG previews, or migrating legacy ProtoLayout TileService tiles to Wear OS widgets. Don't use for mobile home screen AppWidgetProvider or GlanceAppWidget implementations, watch face complications, or full-screen Wear OS activities."
+    },
+    "workflow-builder": {
+      "group": "user-skills",
+      "path": "user-skills/workflow-builder/SKILL.md",
+      "version": "1.0.0",
+      "description": "Design and write deterministic multi-agent workflow scripts (.js files in .claude/workflows/) for Claude Code's Workflow tool. Use when a user wants to build, create, author, scaffold, or run a custom Claude Code workflow, orchestrate sub-agents (fan-out, pipeline, loop, judge-panel), or automate a repeatable multi-step task across fresh-context agents."
+    },
+    "workspace-context-helper": {
+      "group": "user-skills",
+      "path": "user-skills/workspace-context-helper/SKILL.md",
+      "version": "1.0",
+      "description": "Provides workspace context, directory structure metadata, and advanced tools for analysis, management, and sanitization. Use for workspace inspection, cleanup, and architectural analysis."
+    },
+    "wrap-up": {
+      "group": "user-skills",
+      "path": "user-skills/wrap-up/SKILL.md",
+      "version": "2.11.2",
+      "description": "Close out a launched Claude Managed Agent — recap every primitive the founder now owns, regenerate the single-file overview page, and suggest the next 1-2 upgrades. Use when the user says \"wrap up\", \"close this out\", \"what do I own now\", \"give me the summary\", \"recap the agent\", or when the orchestrator routes phase=wrap-up. primitives_inventory.py tables everything owned (agent, environment, session, memory, outcome, deployment); overview_page.py regenerates a self-contained ./my-agent/agent-overview.html; upgrade_suggester.py ranks the next moves from recorded deferrals plus standing hardening steps. Companion to run-without-you; the last stop before phase=done."
+    },
+    "write-a-skill": {
+      "group": "user-skills",
+      "path": "user-skills/write-a-skill/SKILL.md",
+      "version": "1.0.0",
+      "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, build, or author a new skill."
+    },
+    "zen-reasoning": {
+      "group": "user-skills",
+      "path": "user-skills/zen-reasoning/SKILL.md",
+      "version": "1.0",
+      "description": "Guidelines for implementing the Zen Reasoning Protocol for hierarchical agent delegation."
+    },
+    "zero-hallucination-coder": {
+      "group": "user-skills",
+      "path": "user-skills/zero-hallucination-coder/SKILL.md",
+      "version": "1.0",
+      "description": "Runs a disciplined Discuss → Map → Decompose → Execute → Verify loop that grounds code in verified structure — no invented APIs, no assumed imports, no placeholder code — with a lazy-senior-dev YAGNI ladder that deletes unnecessary code before it is written. Use when a coding task is high-stakes, complex, or spans existing code (auth, databases, migrations, multi-file features), or when the user explicitly asks to plan carefully before coding, avoid hallucinated code, or work rigorously. Not for trivial edits, typos, or throwaway one-off scripts — those do not need the full loop."
+    }
+  },
+  "duplicates": [
+    {
+      "name": "termux-environment",
+      "groups": [
+        "system-skills",
+        "user-skills"
+      ]
+    }
+  ],
+  "dependencies": {},
+  "workers": {
+    "env-sentinel": {
+      "name": "env-sentinel",
+      "cmd": "env-sentinel",
+      "gates": [
+        "syntycode",
+        "qa",
+        "tests",
+        "semantic-validate"
+      ],
+      "max_repair": 2,
+      "triggers": [
+        "CODING.ENV_GUARD",
+        "DEBUG.ENV_DRIFT",
+        "SECURITY.SECRET_SCAN",
+        "DEPLOY.ENDPOINT_VALIDATE"
+      ],
+      "env": {
+        "ENV_SENTINEL_MODE": "strict"
+      }
+    },
+    "kg": {
+      "name": "kg",
+      "cmd": "kg run",
+      "gates": [
+        "all"
+      ],
+      "max_repair": 2,
+      "triggers": [
+        "classification",
+        "routing",
+        "synthesis",
+        "enforcement"
+      ],
+      "env": {}
+    },
+    "apexfabric": {
+      "name": "apexfabric",
+      "cmd": "apexctl compile --agent developer --task",
+      "gates": [
+        "qa",
+        "tests"
+      ],
+      "max_repair": 2,
+      "triggers": [
+        "ARCHITECT.SYSTEM_DESIGN",
+        "CODING.COMPLEX_LOGIC",
+        "ANALYSIS.DEEP_RESEARCH"
+      ],
+      "env": {
+        "thermal_limit_c": 39,
+        "lmk_safe": true,
+        "requires_gpu": false
+      }
+    },
+    "asym": {
+      "name": "asym",
+      "cmd": "asym build --worker muse",
+      "gates": [
+        "syntycode",
+        "qa",
+        "tests"
+      ],
+      "max_repair": 2,
+      "triggers": [
+        "CODING.COMPLEX_LOGIC",
+        "ARCHITECT.SYSTEM_DESIGN",
+        "DEBUG.TRACE_FAILURE"
+      ],
+      "env": {
+        "thermal_limit_c": 39,
+        "lmk_safe": true,
+        "requires_gpu": false
+      }
+    },
+    "js-agent": {
+      "name": "js-agent",
+      "cmd": "node",
+      "gates": [
+        "syntycode",
+        "qa"
+      ],
+      "max_repair": 1,
+      "triggers": [
+        "CODING.BOILERPLATE_MULTI",
+        "CODING.LOCAL_FIRST"
+      ],
+      "env": {
+        "thermal_limit_c": 39,
+        "lmk_safe": true,
+        "requires_gpu": false
+      }
+    },
+    "polymath-ai": {
+      "name": "polymath-ai",
+      "cmd": "polymath-ai delegate",
+      "gates": [
+        "syntycode",
+        "qa",
+        "tests"
+      ],
+      "max_repair": 1,
+      "triggers": [
+        "CODING.LOCAL_FIRST",
+        "CODING.BOILERPLATE_MULTI"
+      ],
+      "env": {
+        "thermal_limit_c": 39,
+        "lmk_safe": true,
+        "requires_gpu": false
+      }
+    },
+    "syntycode": {
+      "name": "syntycode",
+      "cmd": "syntycode replace",
+      "gates": [
+        "syntycode",
+        "qa"
+      ],
+      "max_repair": 1,
+      "triggers": [
+        "CODING.REFACTOR_SAFE",
+        "CODING.LOCAL_FIRST"
+      ],
+      "env": {
+        "thermal_limit_c": 39,
+        "lmk_safe": true,
+        "requires_gpu": false
+      }
+    }
+  }
+}

@@ -7,8 +7,8 @@ authors:
 title: "AI Agents Skills Workspace: Autonomous Agent Operating Specification, Skill Auto-Discovery Engine, and Universal Adaptation Ledger"
 version: "2.2.0"
 date-released: 2026-08-07
-url: "https://github.com/polymath-void/gemini-skills-workspace"
-repository-code: "https://github.com/polymath-void/gemini-skills-workspace"
+url: "https://github.com/polymath-void/ai-agents-skills-workspace"
+repository-code: "https://github.com/polymath-void/ai-agents-skills-workspace"
 license: "MIT"
 type: "software"
 abstract: >-

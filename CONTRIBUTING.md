@@ -40,6 +40,10 @@ We warmly welcome contributions from **both human developers and autonomous AI a
 3. **Register in Catalogs**:
    - Add an entry to the skills table in [`README.md`](README.md).
    - Document in [`MEMORY.md`](MEMORY.md).
+   - Regenerate the machine-readable register (commit the diff):
+     ```bash
+     python3 organize_skills.py --registry
+     ```
 4. **Sync Locally**:
    ```bash
    cp -r user-skills/<skill-name> ~/.gemini/antigravity-cli/skills/

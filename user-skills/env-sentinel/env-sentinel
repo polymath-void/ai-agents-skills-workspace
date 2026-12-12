@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""
+EnvSentinel — CLI Entry Point
+Installed as `env-sentinel` in $PREFIX/bin
+"""
+import sys
+import os
+from pathlib import Path
+
+# Resolve the actual skill directory (following symlinks)
+skill_dir = Path(os.path.realpath(__file__)).parent
+sys.path.insert(0, str(skill_dir / "src"))
+
+from env_sentinel import main
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -4,6 +4,8 @@ organize_skills.py - Autonomous skill organization, synchronization, and linter 
 """
 
 import os
+import re
+import json
 import sys
 import shutil
 import argparse
@@ -113,15 +115,123 @@ def audit_skills(base_path):
     for w in warnings:
         print(f"  ⚠️ {w}")
 
+def parse_frontmatter(skill_file):
+    """Minimal YAML frontmatter reader for SKILL.md (name/description/version)."""
+    meta = {}
+    try:
+        text = skill_file.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return meta
+    if not text.startswith("---"):
+        return meta
+    end = text.find("\n---", 3)
+    if end == -1:
+        return meta
+    key = None
+    for line in text[3:end].splitlines():
+        if not line.strip():
+            continue
+        if line[:1] in " \t" and key:
+            meta[key] = (meta[key] + " " + line.strip()).strip()
+            continue
+        if ":" in line:
+            k, v = line.split(":", 1)
+            key = k.strip().lower()
+            meta[key] = v.strip().strip("\"'")
+    return meta
+
+
+def build_registry(base_path, merge_source=None):
+    """Write registry.json: repo-relative skill register (no absolute paths, no symlink targets)."""
+    base = Path(base_path).resolve()
+    merged = {}
+    if merge_source:
+        src = Path(merge_source).expanduser()
+        if src.exists():
+            merged = json.loads(src.read_text(encoding="utf-8"))
+        else:
+            print(f"⚠️  merge source missing, skipping: {src}")
+
+    skills = {}
+    counts = {}
+    duplicates = []
+    seen = {}
+    for group in ["system-skills", "user-skills"]:
+        grp_dir = base / group
+        if not grp_dir.exists():
+            continue
+        group_count = 0
+        for d in sorted(p for p in grp_dir.iterdir() if p.is_dir()):
+            skill_file = d / "SKILL.md"
+            nested = [] if skill_file.exists() else sorted(
+                p.relative_to(base).as_posix() for p in d.rglob("SKILL.md") if ".git" not in p.parts
+            )
+            if not skill_file.exists() and not nested:
+                continue
+            group_count += 1
+            meta = parse_frontmatter(skill_file) if skill_file.exists() else {}
+            entry = {
+                "group": group,
+                "path": (d / "SKILL.md").relative_to(base).as_posix() if skill_file.exists()
+                        else d.relative_to(base).as_posix(),
+                "version": meta.get("version") or "1.0",
+                "description": re.sub(r"\s+", " ", meta.get("description", "")).strip(),
+            }
+            if nested:
+                entry["nested_skills"] = nested
+                if not entry["description"]:
+                    sample = ", ".join(p.split("/")[-2] for p in nested[:4])
+                    entry["description"] = (
+                        f"Multi-skill package bundling {len(nested)} skill specifications ({sample}"
+                        f"{', ...' if len(nested) > 4 else ''})."
+                    )
+            prev = merged.get("skills", {}).get(d.name, {})
+            for inherited in ("triggers", "depends_on"):
+                values = prev.get(inherited) or []
+                if values:
+                    entry[inherited] = values
+            if prev.get("version"):
+                entry["version"] = prev["version"]
+            key = d.name
+            if key in seen:
+                duplicates.append({"name": d.name, "groups": [seen[key], group]})
+                skills[f"{seen[key]}/{d.name}"] = skills.pop(d.name)
+                key = f"{group}/{d.name}"
+            seen[d.name] = group
+            skills[key] = entry
+        counts[group] = group_count
+
+    registry = {
+        "schema_version": "2.0",
+        "repository": "polymath-void/ai-agents-skills-workspace",
+        "generated_by": "organize_skills.py --registry",
+        "path_standard": "repo-relative; never absolute, never symlinked",
+        "counts": {**counts, "total": sum(counts.values())},
+        "skills": skills,
+        "duplicates": duplicates,
+        "dependencies": merged.get("dependencies", {}),
+        "workers": merged.get("workers", {}),
+    }
+    out = base / "registry.json"
+    out.write_text(json.dumps(registry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"✅ registry.json written: {registry['counts']}")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Organize and sync AI Agent skills")
     parser.add_argument("--sync", action="store_true", help="Sync skills from active runtime directories")
     parser.add_argument("--audit", action="store_true", help="Audit skill completeness")
+    parser.add_argument("--registry", action="store_true", help="Rebuild repo-relative registry.json")
+    parser.add_argument("--merge", metavar="REGISTRY_JSON",
+                        help="Local runtime registry to inherit triggers/depends_on/workers from")
     args = parser.parse_args()
 
     current_dir = os.path.dirname(os.path.abspath(__file__))
     if args.sync:
         sync_from_runtime(current_dir)
-    organize_loose_skills(current_dir)
-    if args.audit or not args.sync:
+    if not args.registry and not args.sync:
+        organize_loose_skills(current_dir)
+    if args.registry:
+        build_registry(current_dir, args.merge or os.environ.get("SKILLS_REGISTRY_MERGE"))
+    if args.audit or (not args.sync and not args.registry):
         audit_skills(current_dir)

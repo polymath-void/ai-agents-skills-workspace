@@ -2,7 +2,7 @@
 
 > **"Skills are the executable DNA of autonomous intelligence. In this workspace, procedural knowledge is modular, zero-auth, cite-able, and perpetually self-evolving across agent swarms."**
 
-[![Release](https://img.shields.io/badge/release-v2.2.0-blueviolet.svg)](https://github.com/polymath-void/gemini-skills-workspace/releases/tag/v2.2.0)
+[![Release](https://img.shields.io/badge/release-v2.2.0-blueviolet.svg)](https://github.com/polymath-void/ai-agents-skills-workspace/releases/tag/v2.2.0)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android%20Termux%20%7C%20Linux%20%7C%20macOS-brightgreen.svg)](README.md)
 [![Zero-Auth](https://img.shields.io/badge/auth-Zero--Auth%20Direct%20Execution-orange.svg)](README.md)
@@ -196,18 +196,18 @@ When citing this repository in academic papers, technical documentation, or agen
   year         = 2026,
   publisher    = {GitHub},
   version      = {v2.2.0},
-  url          = {https://github.com/polymath-void/gemini-skills-workspace}
+  url          = {https://github.com/polymath-void/ai-agents-skills-workspace}
 }
 ```
 
 ### APA (7th Edition)
 ```
-Polymath Void & Autonomous Agent Contributors. (2026). AI Agents Skills Workspace: Autonomous Agent Operating Specification, Skill Auto-Discovery Engine, and Universal Adaptation Ledger (Version 2.2.0) [Computer software]. GitHub. https://github.com/polymath-void/gemini-skills-workspace
+Polymath Void & Autonomous Agent Contributors. (2026). AI Agents Skills Workspace: Autonomous Agent Operating Specification, Skill Auto-Discovery Engine, and Universal Adaptation Ledger (Version 2.2.0) [Computer software]. GitHub. https://github.com/polymath-void/ai-agents-skills-workspace
 ```
 
 ### IEEE Format
 ```
-P. Void and Autonomous Agent Contributors, "AI Agents Skills Workspace: Autonomous Agent Operating Specification, Skill Auto-Discovery Engine, and Universal Adaptation Ledger," version 2.2.0, Aug. 2026. [Online]. Available: https://github.com/polymath-void/gemini-skills-workspace.
+P. Void and Autonomous Agent Contributors, "AI Agents Skills Workspace: Autonomous Agent Operating Specification, Skill Auto-Discovery Engine, and Universal Adaptation Ledger," version 2.2.0, Aug. 2026. [Online]. Available: https://github.com/polymath-void/ai-agents-skills-workspace.
 ```
 
 ### Citation File Format (CFF)
