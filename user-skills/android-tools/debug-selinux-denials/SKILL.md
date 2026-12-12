@@ -1,3 +1,8 @@
+---
+name: "debug-selinux-denials"
+description: "To analyze, understand, and write a correct policy to resolve an SELinux denial. Capture, analyze, and craft precise SEPolicy rules (.te files) for AVC denials without compromising Android security. Use for system development tasks on Android devices."
+---
+
 # Skill: Debug SELinux Denials
 
 **Filename:** `skill_debug_selinux_denials.md`

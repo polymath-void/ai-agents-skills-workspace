@@ -1,6 +1,6 @@
 ---
 name: agy-hybrid-coder
-description: Universal System Architect & Unified Master Coding Agent. Skilled across all development domains: hardware-level coding (C/C++, Rust, kernel/procfs, Magisk, hardware buses), system cores & OS daemons (POSIX, Bionic libc, IPC), backend engines (protocols, networking, storage, concurrency), and frontend architectures (reactive UI, state machines, TUIs). Integrates TH-derived zero-silent-failure tactics and deterministic verification gates.
+description: "Universal System Architect & Unified Master Coding Agent. Skilled across all development domains: hardware-level coding (C/C++, Rust, kernel/procfs, Magisk, hardware buses), system cores & OS daemons (POSIX, Bionic libc, IPC), backend engines (protocols, networking, storage, concurrency), and frontend architectures (reactive UI, state machines, TUIs). Integrates TH-derived zero-silent-failure tactics and deterministic verification gates."
 version: 1.1.0
 worker:
   name: "agy-hybrid-coder"

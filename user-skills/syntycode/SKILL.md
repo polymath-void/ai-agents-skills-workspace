@@ -1,5 +1,5 @@
 ---
-name: syntycode-engine
+name: "syntycode"
 description: >-
   Standard Operating Procedure for the SyntyCode Real-World AST Agent Coding Engine.
   Instructs agents on how to index codebases, search symbols, extract token-budgeted outlines,

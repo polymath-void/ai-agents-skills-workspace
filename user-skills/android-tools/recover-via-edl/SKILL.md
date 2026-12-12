@@ -1,3 +1,8 @@
+---
+name: "recover-via-edl"
+description: "To unbrick a hard-bricked Qualcomm-based device using Emergency Download (EDL) mode. Unbrick hard-bricked Qualcomm device in Emergency Download mode using Firehose programmer and QFIL. Use for advanced repair tasks on Android devices."
+---
+
 # Skill: Recover via EDL
 
 **Filename:** `skill_recover_via_edl.md`

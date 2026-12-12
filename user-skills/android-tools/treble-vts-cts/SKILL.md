@@ -1,3 +1,8 @@
+---
+name: "treble-vts-cts"
+description: "To execute and pass Android VTS and CTS compliance tests on custom OEM hardware or GSI system builds. Run Vendor Test Suite (VTS) and Compatibility Test Suite (CTS) to ensure GSI compatibility and Android compliance. Use for security and testing tasks on Android devices."
+---
+
 # Skill: Treble & VTS/CTS Verification
 
 **Filename:** `skill_treble_vts_cts.md`

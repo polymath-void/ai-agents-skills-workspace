@@ -1,5 +1,5 @@
 ---
-name: apex-master
+name: "apex-rage-master"
 description: >-
   The Apex Rage Engine Cognitive Architecture. Triggers deep, 5-Tier 
   metacognitive reasoning, Monte Carlo Tree Search, and Actor-Critic Swarm 

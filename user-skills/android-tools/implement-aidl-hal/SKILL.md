@@ -1,3 +1,8 @@
+---
+name: "implement-aidl-hal"
+description: "To design, write, and integrate a custom AIDL HAL service connecting vendor native drivers to Android system services. Create AIDL-defined Hardware Abstraction Layer (HAL) service for Android Treble architecture. Use for kernel and drivers tasks on Android devices."
+---
+
 # Skill: Implement AIDL HAL Interface
 
 **Filename:** `skill_implement_aidl_hal.md`

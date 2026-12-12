@@ -1,3 +1,8 @@
+---
+name: "execute-aosp-build"
+description: "To successfully compile the Android Open Source Project (AOSP) from source for a specified target device. Compile full Android Open Source Project (AOSP) system images for hardware targets or Cuttlefish emulator. Use for core os knowledge tasks on Android devices."
+---
+
 # Skill: Execute AOSP Build
 
 **Filename:** `skill_execute_aosp_build.md`

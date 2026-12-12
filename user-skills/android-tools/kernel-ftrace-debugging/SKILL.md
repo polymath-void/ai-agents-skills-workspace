@@ -1,3 +1,8 @@
+---
+name: "kernel-ftrace-debugging"
+description: "To debug Linux kernel driver panics, stalls, and memory leaks on Android devices. Diagnose Android kernel crashes, driver latency spikes, and I/O bottlenecks using ftrace, pstore, and kasan. Use for kernel and drivers tasks on Android devices."
+---
+
 # Skill: Kernel & Driver Debugging with ftrace
 
 **Filename:** `skill_kernel_ftrace_debugging.md`

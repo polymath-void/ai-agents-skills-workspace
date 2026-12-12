@@ -1,3 +1,8 @@
+---
+name: "map-android-architecture"
+description: "To analyze and describe the function of any major component of the Android OS, detailing its role and interactions. Analyze and describe the function of any major Android OS component (Zygote, Binder, HAL, ART) detailing role and IPC interactions. Use for core os knowledge tasks on Android devices."
+---
+
 # Skill: Map Android Architecture
 
 **Filename:** `skill_map_android_architecture.md`

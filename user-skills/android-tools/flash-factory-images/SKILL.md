@@ -1,3 +1,8 @@
+---
+name: "flash-factory-images"
+description: "To restore a device to its original software state by flashing official firmware. Restore an Android device to stock factory software by flashing official partition binaries. Use for device manipulation tasks on Android devices."
+---
+
 # Skill: Flash Factory Images
 
 **Filename:** `skill_flash_factory_images.md`

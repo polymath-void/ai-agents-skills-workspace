@@ -1,3 +1,8 @@
+---
+name: "frida-tracing"
+description: "To inspect internal runtime states and hook method invocations within Android system_server or app processes. Dynamically instrument Android framework services and system_server using Frida hooks. Use for reverse engineering tasks on Android devices."
+---
+
 # Skill: Frida System Server & Framework Tracing
 
 **Filename:** `skill_frida_tracing.md`

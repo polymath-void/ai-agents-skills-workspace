@@ -1,3 +1,8 @@
+---
+name: "unlock-bootloader"
+description: "To unlock the bootloader of a supported Android device to allow flashing of custom images. Enable OEM unlock and issue fastboot protocols to unlock bootloader for custom system flashing. Use for device manipulation tasks on Android devices."
+---
+
 # Skill: Unlock Bootloader
 
 **Filename:** `skill_unlock_bootloader.md`

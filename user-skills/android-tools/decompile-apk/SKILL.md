@@ -1,3 +1,8 @@
+---
+name: "decompile-apk"
+description: "To decompile an Android Application Package (APK) to analyze its source code and resources. Decompile Android APK using Apktool and JADX to reconstruct AndroidManifest.xml, resources, Smali assembly, and Java code. Use for reverse engineering tasks on Android devices."
+---
+
 # Skill: Decompile APK
 
 **Filename:** `skill_decompile_apk.md`

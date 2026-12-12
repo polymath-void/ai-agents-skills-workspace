@@ -1,3 +1,8 @@
+---
+name: "diagnose-brick-state"
+description: "To accurately determine if a non-booting device is soft-bricked or hard-bricked. Differentiate between soft brick (bootloop, fastboot accessible) and hard brick (EDL QDLoader 9008, MTK Preloader). Use for advanced repair tasks on Android devices."
+---
+
 # Skill: Diagnose Brick State
 
 **Filename:** `skill_diagnose_brick_state.md`
